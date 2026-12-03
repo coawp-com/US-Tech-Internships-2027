@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Search every role on coawp.com
+    url: "https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech"
+    about: Filter by major, city and term, and get new roles by email every morning.
