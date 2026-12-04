@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,079 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,080 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,7 +11,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 310 | 39 |
+| [Software Engineering](#software-engineering) | 311 | 39 |
 | [Data & Analytics](#data--analytics) | 184 | 17 |
 | [AI & Machine Learning](#ai--machine-learning) | 234 | 22 |
 | [IT & Infrastructure](#it--infrastructure) | 63 | 6 |
@@ -23,7 +23,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>310 open roles</sub>
+<sub>311 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -148,6 +148,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Arch Insurance** | Originations Portal IT, Intern | Greensboro, NC | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/f2330c64-881b-442c-8106-82a238becf26?from=github-us-tech) |
 | **CNH Industrial** | Firmware Software, Intern | Oak Brook, IL | 4 months | Nov 2 | [Apply ↗](https://coawp.com/go/46447e0c-e1e5-43ba-ab91-4b808d1d9f00?from=github-us-tech) |
 | **HP** | Software Engineering – Product & Developer Productivity, Intern | San Francisco, CA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/4d74801d-a4f8-4871-85b2-c431e2db0903?from=github-us-tech) |
+| **Sun Life** | Business Operations Software Engineer, Co-op | Wellesley, MA<br>Hartford, CT<br><sub>+3 more</sub> | Winter 2027<br><sub>6 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/40d5d3ce-2c29-4d2b-acc6-6c7749ea1176?from=github-us-tech) |
 | **NVIDIA** | Math Libraries – cuEST, Intern | Santa Clara, CA | Summer 2027 | Nov 1 | [Apply ↗](https://coawp.com/go/06df1e5b-c3cf-457e-a048-8656de0fe428?from=github-us-tech) |
 | **RTX (Pratt & Whitney, Collins)** | Software Engineer, Co-op | Iowa | Summer, Fall 2027 | Nov 1 | [Apply ↗](https://coawp.com/go/16c8c6c5-c0a9-4958-ad4d-512b577a7aa3?from=github-us-tech) |
 | **NVIDIA** | Compiler Software Engineering, Intern | Redmond, WA | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/cd398e30-0847-4871-b9bc-4f422a140e09?from=github-us-tech) |
