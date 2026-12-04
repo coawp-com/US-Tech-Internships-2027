@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,076 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,075 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -16,7 +16,7 @@ If this list helps, star it so you can find it again and other students can find
 | [AI & Machine Learning](#ai--machine-learning) | 232 | 22 |
 | [IT & Infrastructure](#it--infrastructure) | 64 | 7 |
 | [Cybersecurity](#cybersecurity) | 65 | 8 |
-| [Product & Project Management](#product--project-management) | 146 | 9 |
+| [Product & Project Management](#product--project-management) | 145 | 9 |
 | [Design](#design) | 76 | 18 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -922,7 +922,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>146 open roles</sub>
+<sub>145 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -981,7 +981,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Gentex** | Business Systems, Intern | Holland, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/eb711787-2cd0-48c3-962a-74cf580b4831?from=github-us-tech) |
 | **Schweitzer Engineering Laboratories** | Project Coordinator, Intern | Plymouth, MI<br>Houston, TX<br><sub>+1 more</sub> | — | Nov 11 | [Apply ↗](https://coawp.com/go/af2a7467-375b-47ae-ab8f-625d9bc5e7c0?from=github-us-tech) |
 | **Cummins** | Information Technology, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Nov 11 | [Apply ↗](https://coawp.com/go/542fb34c-6c7e-4976-aa6d-32ceb603e570?from=github-us-tech) |
-| **BMO** | Treasury & Payment Solutions Strategy, Intern | Chicago, IL | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/08a63fe7-6a61-4c10-b71c-1016ecdc21dc?from=github-us-tech) |
 | **JLL** | Project & Development Services, Intern | Nashville, TN | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/dc12d5fc-9395-49cc-a03d-7d851f54bf66?from=github-us-tech) |
 | **NBCUniversal** | Ad Products – Advertising & Partnerships, Intern | New York City, NY | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/56e394ae-3e5d-4375-8567-aab390e8c216?from=github-us-tech) |
 | ↳ | Product Management – Streaming Platforms, Intern | New York City, NY | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/d1c24083-d5e4-4905-8bfd-bd0750fb8da7?from=github-us-tech) |
