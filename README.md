@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,182 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,181 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 315 | 38 |
-| [Data & Analytics](#data--analytics) | 216 | 23 |
+| [Data & Analytics](#data--analytics) | 215 | 23 |
 | [AI & Machine Learning](#ai--machine-learning) | 246 | 22 |
 | [IT & Infrastructure](#it--infrastructure) | 68 | 5 |
 | [Cybersecurity](#cybersecurity) | 65 | 7 |
@@ -347,7 +347,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>216 open roles</sub>
+<sub>215 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -448,7 +448,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Samsung** | 5G Network Intelligence and Automation, Intern | Plano, TX | — | Nov 9 | [Apply ↗](https://coawp.com/go/6d5a79e2-a838-4bae-8534-431164f788a8?from=github-us-tech) |
 | **Walmart** | Data Science & Data Analytics – Last Mile Delivery, Intern | Bentonville, AR | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/5c819da3-e2b2-472d-83df-ca5a6b9c2139?from=github-us-tech) |
 | **NBCUniversal** | Studio Operations – Data Analytics, Intern | Universal City, CA | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/511d7236-b438-48e3-86a9-2727bc810c7d?from=github-us-tech) |
-| **Rambus** | Intern | San Jose, CA | — | Nov 9 | [Apply ↗](https://coawp.com/go/9a8a0ead-e37f-4b9e-b8e0-bd4b678a82e6?from=github-us-tech) |
 | **AstraZeneca** | Network Planning & Data Analytics, Intern | California | Summer 2027 | Nov 8 | [Apply ↗](https://coawp.com/go/6faaa19d-e8c8-44e9-8bfe-f460f00a0925?from=github-us-tech) |
 | **Eli Lilly Canada** | MS Statistics, Intern | Indianapolis, IN | — | Nov 8 | [Apply ↗](https://coawp.com/go/6fffd9e1-322e-4805-ad3b-df6f9acb5d1e?from=github-us-tech) |
 | ↳ | PhD Statistician, Intern | Indianapolis, IN | — | Nov 8 | [Apply ↗](https://coawp.com/go/e2736976-bd12-4aec-b1b1-ac35ff3f2216?from=github-us-tech) |
