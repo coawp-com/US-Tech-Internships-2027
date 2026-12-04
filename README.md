@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Software Engineering](#software-engineering) | 310 | 39 |
 | [Data & Analytics](#data--analytics) | 184 | 17 |
 | [AI & Machine Learning](#ai--machine-learning) | 234 | 22 |
-| [IT & Infrastructure](#it--infrastructure) | 63 | 5 |
+| [IT & Infrastructure](#it--infrastructure) | 63 | 6 |
 | [Cybersecurity](#cybersecurity) | 64 | 7 |
 | [Product & Project Management](#product--project-management) | 147 | 10 |
 | [Design](#design) | 77 | 17 |
@@ -782,6 +782,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Cintas** | IT – Desktop, Intern | Mason, OH | — | Dec 3 | [Apply ↗](https://coawp.com/go/ef4a9503-f168-459a-a24f-2095779c3c76?from=github-us-tech) |
 | **WW** | Service Desk Logistics, Intern | New York City, NY | 6 months | Dec 3 | [Apply ↗](https://coawp.com/go/4dd3d046-5df9-40eb-8146-11ae72e8bb63?from=github-us-tech) |
 | **Milliman** | IT Support – Property and Casualty, Intern | Brookfield, WI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/a3c3ca33-ffac-488a-9382-c80f3d170923?from=github-us-tech) |
 | **RTX (Pratt & Whitney, Collins)** | Systems Administrator, Co-op | Cambridge, MA | Spring, Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a686469a-24ef-46e1-b0ae-7abdf881cded?from=github-us-tech) |
@@ -806,7 +807,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Welltower** | IT Support Analyst, Intern | Dallas, TX | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/25d2a31e-2d0e-4032-87d2-76b7652fa141?from=github-us-tech) |
 | ↳ | IT Support Analyst, Intern | Toledo, OH | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/4219326f-6676-4039-b3e2-49fbb452ffa1?from=github-us-tech) |
 | **Cadence** | IT – Techstop Support, Intern | San Jose, CA | 12 months | Nov 4 | [Apply ↗](https://coawp.com/go/50d9d228-20c3-44c9-b3c4-000cd5c0f51e?from=github-us-tech) |
-| **Cintas** | IT – Desktop, Intern | Mason, OH | — | Nov 4 | [Apply ↗](https://coawp.com/go/ef4a9503-f168-459a-a24f-2095779c3c76?from=github-us-tech) |
 | **Leidos** | Migration Execution, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/15934a63-9178-4e04-87dc-8dba91fb2a1c?from=github-us-tech) |
 | **Ericsson** | Customer Support, Intern | Plano, TX<br><sub>Hybrid</sub> | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/ab7abe70-c739-4bd9-8c06-254f145f047e?from=github-us-tech) |
 | **Heroux-Devtek** | IT, Intern | Livonia, MI | 3 months | Nov 3 | [Apply ↗](https://coawp.com/go/8b8149ee-a3e7-4a19-b969-ae707dc29c22?from=github-us-tech) |
