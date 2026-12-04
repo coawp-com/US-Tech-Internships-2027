@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,080 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,082 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Software Engineering](#software-engineering) | 311 | 39 |
 | [Data & Analytics](#data--analytics) | 184 | 17 |
 | [AI & Machine Learning](#ai--machine-learning) | 234 | 22 |
-| [IT & Infrastructure](#it--infrastructure) | 63 | 6 |
-| [Cybersecurity](#cybersecurity) | 64 | 7 |
+| [IT & Infrastructure](#it--infrastructure) | 64 | 7 |
+| [Cybersecurity](#cybersecurity) | 65 | 8 |
 | [Product & Project Management](#product--project-management) | 147 | 10 |
 | [Design](#design) | 77 | 17 |
 
@@ -779,12 +779,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## IT & Infrastructure
 
-<sub>63 open roles</sub>
+<sub>64 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cintas** | IT – Desktop, Intern | Mason, OH | — | Dec 3 | [Apply ↗](https://coawp.com/go/ef4a9503-f168-459a-a24f-2095779c3c76?from=github-us-tech) |
 | **WW** | Service Desk Logistics, Intern | New York City, NY | 6 months | Dec 3 | [Apply ↗](https://coawp.com/go/4dd3d046-5df9-40eb-8146-11ae72e8bb63?from=github-us-tech) |
+| **Canadian Solar** | IT, Intern | Mesquite, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/1777e0ba-af33-4f1e-8683-b9e8b92b6f93?from=github-us-tech) |
 | **Milliman** | IT Support – Property and Casualty, Intern | Brookfield, WI | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/a3c3ca33-ffac-488a-9382-c80f3d170923?from=github-us-tech) |
 | **RTX (Pratt & Whitney, Collins)** | Systems Administrator, Co-op | Cambridge, MA | Spring, Summer 2027<br><sub>8 months</sub> | Dec 1 | [Apply ↗](https://coawp.com/go/a686469a-24ef-46e1-b0ae-7abdf881cded?from=github-us-tech) |
 | **Robinhood** | Corporate Systems, Intern | Menlo Park, CA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/6cceca29-3a25-4523-ae3d-c03215a0cd9b?from=github-us-tech) |
@@ -851,10 +852,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>64 open roles</sub>
+<sub>65 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Visa** | Associate Cybersecurity Engineer, Intern | Ashburn, VA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/47066b43-ebe9-4f09-b58c-b5674aacc5b2?from=github-us-tech) |
 | **Ericsson** | Cybersecurity, Intern | Plano, TX | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/cbfa8011-fe54-4c6c-a299-8e06c42c1250?from=github-us-tech) |
 | **HUB International** | Security Vulnerability, Intern | Chicago, IL | — | Dec 1 | [Apply ↗](https://coawp.com/go/5931b278-4b0f-49ad-84f0-3eea49b2701c?from=github-us-tech) |
 | **Motorola Solutions** | Cyber Security, Intern | Chicago, IL<br>Schaumburg, IL | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/9dd444e3-9150-4e62-85d8-c80e6d7b7137?from=github-us-tech) |
