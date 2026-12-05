@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,042 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,041 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,11 +13,11 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 299 | 39 |
 | [Data & Analytics](#data--analytics) | 184 | 22 |
-| [AI & Machine Learning](#ai--machine-learning) | 230 | 24 |
+| [AI & Machine Learning](#ai--machine-learning) | 228 | 24 |
 | [IT & Infrastructure](#it--infrastructure) | 62 | 7 |
 | [Cybersecurity](#cybersecurity) | 57 | 9 |
 | [Product & Project Management](#product--project-management) | 137 | 11 |
-| [Design](#design) | 73 | 18 |
+| [Design](#design) | 74 | 19 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -524,7 +524,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>230 open roles</sub>
+<sub>228 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -565,7 +565,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **LinkedIn** | AI/​ML Engineer, Master's, Intern | Mountain View, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/b159d25f-77a9-4240-bc76-5251625cf716?from=github-us-tech) |
 | ↳ | AI/​ML Engineer – Generative AI, PhD, Intern | Mountain View, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 19 | [Apply ↗](https://coawp.com/go/6c29c7c4-d2b2-4a3d-ba58-7a936226e66a?from=github-us-tech) |
 | ↳ | AI/​ML Engineer – Search and Recommender Systems, Intern | Mountain View, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/5a67cc03-13db-4fcd-8aeb-923d39539f4b?from=github-us-tech) |
-| **Waymo** | PhD – Agentic AI, Intern | Mountain View, CA | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/2e57b680-4a89-4030-b1a8-af7b76d82abd?from=github-us-tech) |
 | **Texas Instruments** | Synthetic Data for Edge AI System Engineer, Intern | Dallas, TX | — | Nov 19 | [Apply ↗](https://coawp.com/go/85aeb363-2163-45fe-8bdc-c3f28fd017e5?from=github-us-tech) |
 | ↳ | Compute In-Memory System Engineer, Intern | Dallas, TX | — | Nov 19 | [Apply ↗](https://coawp.com/go/a099cf00-415d-4d1d-bdd7-1b9c406ffb48?from=github-us-tech) |
 | ↳ | Systems Engineering – Robotics and AI, Intern | Dallas, TX | — | Nov 19 | [Apply ↗](https://coawp.com/go/60768570-c0b1-4699-8def-03c99226e5e3?from=github-us-tech) |
@@ -699,8 +698,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Waymo** | PhD Research – World Modeling Evaluation, Intern | Mountain View, CA | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/85fc1233-d4f4-4c49-8f5e-970573b4899b?from=github-us-tech) |
 | ↳ | PhD Machine Learning – Planning/​Prediction, Intern | Mountain View, CA | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/8f6facb2-f5e8-4a9b-b1e0-93e25b2f3698?from=github-us-tech) |
 | **Roblox** | Applied Scientist – PhD, Intern | San Mateo, CA | Winter, Summer, Fall 2027<br><sub>3 or 4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/684d8b74-e906-41b4-81f4-97e87b6b660d?from=github-us-tech) |
-| **Waymo** | Perception – Robotics, Intern | Mountain View, CA | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/ac658614-4cf9-4d1c-b91a-6f20f99a8ffb?from=github-us-tech) |
-| ↳ | Research, MS/​PhD – Perception Foundation Models, Intern | Mountain View, CA | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/556d5e4e-e7fc-4fd0-9e0c-d2d17967427f?from=github-us-tech) |
+| **Waymo** | Research, MS/​PhD – Perception Foundation Models, Intern | Mountain View, CA | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/556d5e4e-e7fc-4fd0-9e0c-d2d17967427f?from=github-us-tech) |
 | **HPE** | AI Performance Engineering, Intern | Spring, TX | — | Oct 6 | [Apply ↗](https://coawp.com/go/59439d8e-7e6c-4e00-83cf-f69be0d7fe81?from=github-us-tech) |
 | **Faire** | Applied AI/​ML Scientist, Intern | San Francisco, CA | Winter 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/7717721c-751a-43ac-acfb-5af3b411ef18?from=github-us-tech) |
 | **JPMorgan Chase** | Risk Modeling Associate Program, Intern | Wilmington, DE<br>Plano, TX<br><sub>+3 more</sub> | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/93aa9682-59d1-453c-91cd-080f86bcc202?from=github-us-tech) |
@@ -1046,10 +1044,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>73 open roles</sub>
+<sub>74 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Gentex** | UI/​UX Design, Intern | Zeeland, MI | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/ca6b153e-f546-4d72-b537-c5d5266609f5?from=github-us-tech) |
 | **Hubbell** | Marketing – Design, Intern | Farmington, CT | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/7e976295-f158-4a2d-b535-8805b5f1e9e8?from=github-us-tech) |
 | **Stantec** | Architectural, Intern | Chicago, IL | — | Dec 2 | [Apply ↗](https://coawp.com/go/8cffc87d-6b1b-4e2b-919f-e00a39d72db2?from=github-us-tech) |
 | **Ryan** | UX Design, Intern | Plano, TX | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/fc3a9d1d-1350-4b81-9db7-9612ce2ff056?from=github-us-tech) |
