@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**660 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**659 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -17,7 +17,7 @@ If this list helps, star it so you can find it again and other students can find
 | [IT & Infrastructure](#it--infrastructure) | 32 | 5 |
 | [Cybersecurity](#cybersecurity) | 33 | 5 |
 | [Product & Project Management](#product--project-management) | 90 | 5 |
-| [Design](#design) | 55 | 9 |
+| [Design](#design) | 54 | 9 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -682,7 +682,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>55 open roles</sub>
+<sub>54 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -695,7 +695,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Microsoft** | Product Design, Intern | Redmond, WA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/fe1b1d97-cb6e-4748-80c4-d9d9c0fef714?from=github-us-tech) |
 | ↳ | UX Engineer, Intern | Redmond, WA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/cdfd5f4d-e885-4d4a-b170-63bd243e4477?from=github-us-tech) |
 | ↳ | UX Research, Intern | Redmond, WA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/2515688d-a2eb-4ac7-9283-d2007f3274c9?from=github-us-tech) |
-| **Morningstar** | Design, Intern | Chicago, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/22f4bad3-7977-4bdd-8590-e1b084ed3534?from=github-us-tech) |
 | **Minitab** | Graphic Design, Intern | Chicago, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/82ddde0c-8ede-40a9-b571-5c99508f58fb?from=github-us-tech) |
 | **Bosch** | Digital Design – AI + Automation, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/4ea7107c-8ef9-4656-92f1-42fabdd33070?from=github-us-tech) |
 | ↳ | Video Production – AI & Automation, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/fe7d501b-5d9a-4e36-9b6e-d9c457772153?from=github-us-tech) |
