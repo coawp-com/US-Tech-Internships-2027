@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 157 | 19 |
-| [Data & Analytics](#data--analytics) | 123 | 16 |
+| [Data & Analytics](#data--analytics) | 123 | 21 |
 | [AI & Machine Learning](#ai--machine-learning) | 160 | 11 |
 | [IT & Infrastructure](#it--infrastructure) | 32 | 5 |
 | [Cybersecurity](#cybersecurity) | 32 | 5 |
@@ -193,6 +193,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | Finance – Analytics & Reporting, Intern | St. Louis, MO | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/ad7cab01-f5b0-4a2e-ad36-f8aae3015dd1?from=github-us-tech) |
+| ↳ | Finance – Pricing Operations, Intern | St. Louis, MO | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/9bf087d1-691c-4875-9488-346c8432e282?from=github-us-tech) |
+| ↳ | Operations – Manufacturing, Intern | Corona, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/9dc16b0f-6b90-455c-8b25-406080103712?from=github-us-tech) |
+| ↳ | Sales – Channel Partner Analytics, Intern | Tulsa, OK | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/f613d944-9e89-4dfe-a7ce-5c796a62e9cc?from=github-us-tech) |
+| ↳ | Sales, Intern | United States | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/1667f10a-3812-4b67-b1a5-cd2ced631e57?from=github-us-tech) |
 | **Lazard** | Data Governance, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/7e7a422c-d6ae-47f7-9662-07312dfa55f5?from=github-us-tech) |
 | **Honeywell** | Data Eng (Master's), Intern | Atlanta, GA | — | Dec 4 | [Apply ↗](https://coawp.com/go/7fa40b73-6192-49a7-b93a-226946df1c7c?from=github-us-tech) |
 | ↳ | PhD Data Science Engineer, Co-op | Atlanta, GA | — | Dec 4 | [Apply ↗](https://coawp.com/go/46915285-c467-48e9-9823-878d8103c0c4?from=github-us-tech) |
@@ -257,11 +262,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **onsemi** | AI & Data Analytics, Intern | Scottsdale, AZ | Spring 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/756f5828-bfe0-43ea-8874-659dc411820a?from=github-us-tech) |
 | **Eli Lilly Canada** | MS Statistics, Intern | Indianapolis, IN | — | Nov 8 | [Apply ↗](https://coawp.com/go/6fffd9e1-322e-4805-ad3b-df6f9acb5d1e?from=github-us-tech) |
 | ↳ | PhD Statistician, Intern | Indianapolis, IN | — | Nov 8 | [Apply ↗](https://coawp.com/go/e2736976-bd12-4aec-b1b1-ac35ff3f2216?from=github-us-tech) |
-| **Hubbell** | Finance – Analytics & Reporting, Intern | St. Louis, MO | Summer 2027 | Nov 7 | [Apply ↗](https://coawp.com/go/ad7cab01-f5b0-4a2e-ad36-f8aae3015dd1?from=github-us-tech) |
-| ↳ | Finance – Pricing Operations, Intern | St. Louis, MO | Summer 2027 | Nov 7 | [Apply ↗](https://coawp.com/go/9bf087d1-691c-4875-9488-346c8432e282?from=github-us-tech) |
-| ↳ | Operations – Manufacturing, Intern | Corona, CA | Summer 2027 | Nov 7 | [Apply ↗](https://coawp.com/go/9dc16b0f-6b90-455c-8b25-406080103712?from=github-us-tech) |
-| ↳ | Sales – Channel Partner Analytics, Intern | Tulsa, OK | Summer 2027 | Nov 7 | [Apply ↗](https://coawp.com/go/f613d944-9e89-4dfe-a7ce-5c796a62e9cc?from=github-us-tech) |
-| ↳ | Sales, Intern | United States | Summer 2027 | Nov 7 | [Apply ↗](https://coawp.com/go/1667f10a-3812-4b67-b1a5-cd2ced631e57?from=github-us-tech) |
 | **Bosch** | Motorsport Software and Data Analytics Graduate, Intern | Farmington Hills, MI | — | Nov 6 | [Apply ↗](https://coawp.com/go/1c2b86d1-aa10-40c9-ba1f-f7459a223b24?from=github-us-tech) |
 | **Match Group** | Data Scientist, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/0d05f8cb-79f9-4541-b1e7-130314e0ec05?from=github-us-tech) |
 | **Welltower** | Business Insights, Intern | Dallas, TX | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/81c8e485-d24e-4b41-9220-38c275f581ba?from=github-us-tech) |
