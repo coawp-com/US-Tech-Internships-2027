@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**663 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**660 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,19 +11,19 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 163 | 19 |
+| [Software Engineering](#software-engineering) | 162 | 19 |
 | [Data & Analytics](#data--analytics) | 126 | 16 |
-| [AI & Machine Learning](#ai--machine-learning) | 163 | 11 |
+| [AI & Machine Learning](#ai--machine-learning) | 162 | 11 |
 | [IT & Infrastructure](#it--infrastructure) | 32 | 5 |
 | [Cybersecurity](#cybersecurity) | 33 | 5 |
-| [Product & Project Management](#product--project-management) | 91 | 5 |
+| [Product & Project Management](#product--project-management) | 90 | 5 |
 | [Design](#design) | 55 | 9 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>163 open roles</sub>
+<sub>162 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -159,7 +159,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Engineering – Government Technologies, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/ac4adaab-dcad-4e4d-9e6f-07c222a452d6?from=github-us-tech) |
 | ↳ | Software Engineering, Intern | San Diego, CA<br>Austin, TX<br><sub>+6 more</sub> | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/ca02ed0e-f28e-4780-8982-eb5a3fdc2beb?from=github-us-tech) |
 | **Honeywell** | Software Engineer, Co-op | Pittsford, NY | Spring, Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/a4b154a9-72ac-4c75-a165-1d5114c78448?from=github-us-tech) |
-| **AspenTech** | Software Development – Digital Grid Management, Intern | Medina, MN | Summer 2027<br><sub>3 months</sub> | Sep 15 | [Apply ↗](https://coawp.com/go/019bc41b-71e4-4816-b432-09b448a4de41?from=github-us-tech) |
 | **Emerson** | Software Engineering – ADG System R&D, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Sep 15 | [Apply ↗](https://coawp.com/go/63c2702a-2809-4353-8da8-fd7dc4f475f2?from=github-us-tech) |
 | **NOV** | Software Engineering, Intern | Houston, TX | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/3b6576af-3607-4da3-90e1-121d817cdf34?from=github-us-tech) |
 | **DoorDash** | Software Engineer, Intern | Seattle, WA | Summer 2027<br><sub>3 months</sub> | Sep 14 | [Apply ↗](https://coawp.com/go/54a370f3-7bf7-4498-9038-2bb49099547b?from=github-us-tech) |
@@ -330,7 +329,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>163 open roles</sub>
+<sub>162 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -485,7 +484,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | PhD – Learning-Based Behavior for Special Vehicles, Intern | Mountain View, CA | Summer 2027 | Sep 18 | [Apply ↗](https://coawp.com/go/16215cfc-70e5-4127-b137-6a3474366466?from=github-us-tech) |
 | **Qualcomm** | Machine Learning & Artificial Intelligence Engineering, Intern | San Diego, CA<br>Austin, TX<br><sub>+5 more</sub> | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/155d01f2-5753-481e-a5c2-ae2c019bd2e2?from=github-us-tech) |
 | **Ramp** | Applied Scientist, Intern | New York City, NY<br><sub>Remote</sub> | — | Sep 14 | [Apply ↗](https://coawp.com/go/49db2af7-0994-4ee4-bfac-462b02547b60?from=github-us-tech) |
-| **AspenTech** | Data Science, Intern | Bedford, MA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/eb413524-9d25-4cd4-ae4b-4778d753ae58?from=github-us-tech) |
 | **Waymo** | PhD Safety Research – Human Behavior Analytics, Intern | Mountain View, CA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/c2089295-94b8-4555-89ba-dc414754ddfd?from=github-us-tech) |
 | **Lyft** | Data Science – Algorithms, Intern | New York City, NY | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/b5f9ead8-d25e-4fcb-a335-5f20cb8abc79?from=github-us-tech) |
 | ↳ | Data Science – Algorithms, Intern | San Francisco, CA | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/d8fee8ff-a8d3-4ddc-8423-1d3fe7130db2?from=github-us-tech) |
@@ -585,7 +583,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>91 open roles</sub>
+<sub>90 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -661,7 +659,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **General Motors** | Digital Product – Product Management (MBA), Intern | Warren, MI<br>Austin, TX<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Sep 17 | [Apply ↗](https://coawp.com/go/f5a100e1-a177-459f-99a9-e9640ad61e25?from=github-us-tech) |
 | **Qualcomm** | Information Technology (IT), Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/4c887546-d288-4862-b890-a2b92f2e0449?from=github-us-tech) |
 | ↳ | Product Management, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/7492117c-5bfd-4881-bacd-f89ffd7890dd?from=github-us-tech) |
-| **AspenTech** | Product Owner – Product Management, Intern | Bedford, MA<br>Houston, TX | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/72a65649-2ca4-4404-875f-dc13ff46f47b?from=github-us-tech) |
 | **Waymo** | MBA Salesforce Product Owner, Intern | Los Angeles, CA | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/1417cc08-4cc4-4cba-8f75-6d2db3e9eb44?from=github-us-tech) |
 | **Honeywell Aerospace** | Intern (Bachelor's) - Spring Co-Op | Phoenix, AZ | — | Sep 15 | [Apply ↗](https://coawp.com/go/3bfceea8-4951-438a-921e-8f37d1371673?from=github-us-tech) |
 | **Emerson** | Software Product Management, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Sep 11 | [Apply ↗](https://coawp.com/go/acdde4c9-58f4-4a38-b3d2-8b039d2503dc?from=github-us-tech) |
