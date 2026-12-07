@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**659 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**658 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 162 | 19 |
-| [Data & Analytics](#data--analytics) | 126 | 16 |
+| [Data & Analytics](#data--analytics) | 125 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 162 | 11 |
 | [IT & Infrastructure](#it--infrastructure) | 32 | 5 |
 | [Cybersecurity](#cybersecurity) | 33 | 5 |
@@ -194,7 +194,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>126 open roles</sub>
+<sub>125 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -255,7 +255,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Minitab** | Research & Design, Intern | State College, PA | — | Nov 13 | [Apply ↗](https://coawp.com/go/85d02e0d-310d-453c-83d2-17ea5b0526f0?from=github-us-tech) |
 | **Pinterest** | Sales Analytics, Intern | San Francisco, CA<br><sub>Remote</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/22bd62b7-f795-4d49-b0d6-340102d98944?from=github-us-tech) |
 | **SharkNinja** | Data Science, Intern | Needham, MA | Summer 2027<br><sub>4 months</sub> | Nov 12 | [Apply ↗](https://coawp.com/go/bc5976dc-823b-4f82-8b88-d0af95c86b1b?from=github-us-tech) |
-| **Dow** | Infrastructure Mapping & Data Quality, Co-op | Midland, MI | 12 months | Nov 10 | [Apply ↗](https://coawp.com/go/64bdb4b2-d0b2-4544-a220-9238763b8f54?from=github-us-tech) |
 | **Arista Networks** | Data Analytics, Intern | Austin, TX<br><sub>Remote</sub> | — | Nov 10 | [Apply ↗](https://coawp.com/go/adc1b781-6185-4882-9933-e548dbebddbe?from=github-us-tech) |
 | **Bosch** | Sales Operations, Intern | Dallas, TX | — | Nov 10 | [Apply ↗](https://coawp.com/go/a809be44-7e46-4a9f-8882-8597d62a963c?from=github-us-tech) |
 | ↳ | Sales Operations, Intern | Watertown, MA | — | Nov 10 | [Apply ↗](https://coawp.com/go/7524d1ab-f0fb-4bad-bf09-035985a31da2?from=github-us-tech) |
