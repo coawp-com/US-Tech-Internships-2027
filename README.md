@@ -7,7 +7,7 @@
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
 > [!TIP]
-> Find yours faster on **[coawp.com](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning.
+> Find yours faster on **[coawp.com](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**. Filter by major, city and term, see the skills each role asks for, and get new roles by email every morning. Or **[add coawp to Claude](https://coawp.com/claude?from=github-us-tech)** and it can check for new roles that fit you every morning.
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
