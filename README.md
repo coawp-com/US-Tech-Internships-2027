@@ -2,9 +2,9 @@
 
 # US Tech Internships 2027
 
-**628 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**625 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,11 +13,11 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 152 | 17 |
+| [Software Engineering](#software-engineering) | 151 | 17 |
 | [Data & Analytics](#data--analytics) | 120 | 19 |
-| [AI & Machine Learning](#ai--machine-learning) | 160 | 10 |
+| [AI & Machine Learning](#ai--machine-learning) | 159 | 10 |
 | [IT & Infrastructure](#it--infrastructure) | 31 | 5 |
-| [Cybersecurity](#cybersecurity) | 31 | 3 |
+| [Cybersecurity](#cybersecurity) | 30 | 3 |
 | [Product & Project Management](#product--project-management) | 81 | 5 |
 | [Design](#design) | 53 | 9 |
 
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>152 open roles</sub>
+<sub>151 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -108,7 +108,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Skydio** | Mobile Software Engineer, Intern | San Mateo, CA<br><sub>Remote</sub> | Summer 2027 | Oct 20 | [Apply ↗](https://coawp.com/go/92acfccb-5d10-4ac6-ad5f-58d93cac9eb9?from=github-us-tech) |
 | **Braze** | Software Engineering, Intern | New York City, NY | — | Oct 19 | [Apply ↗](https://coawp.com/go/9f9f7764-6e8b-48d6-b752-73f8198cef89?from=github-us-tech) |
 | **DoorDash** | Operations Research (PhD), Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Oct 19 | [Apply ↗](https://coawp.com/go/9f250543-de67-47ae-9a70-c52c2cf9687e?from=github-us-tech) |
-| **Skydio** | Manufacturing Software Engineer, Intern | San Mateo, CA<br><sub>Remote</sub> | Winter 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/0180ce25-70f2-4add-adce-68bd93046cdf?from=github-us-tech) |
 | **Point72** | Software Engineer, Intern | New York City, NY | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/f52477d2-a769-4158-bad2-6a4c752b45aa?from=github-us-tech) |
 | **General Motors** | AI/​ML Engineer – Autonomous Vehicle ML Infra, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | — | Oct 13 | [Apply ↗](https://coawp.com/go/80024799-0ed4-4e9c-8e19-93b93c36e7fb?from=github-us-tech) |
 | ↳ | AI/​ML Engineer – Capacity & Performance Engineering, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | — | Oct 13 | [Apply ↗](https://coawp.com/go/ce390691-0dd4-461f-852d-7ade87cfade5?from=github-us-tech) |
@@ -315,7 +314,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>160 open roles</sub>
+<sub>159 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -437,7 +436,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | PhD Machine Learning – Planning/​Prediction, Intern | Mountain View, CA | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/8f6facb2-f5e8-4a9b-b1e0-93e25b2f3698?from=github-us-tech) |
 | **Roblox** | Applied Scientist – PhD, Intern | San Mateo, CA | Winter, Summer, Fall 2027<br><sub>3 or 4 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/684d8b74-e906-41b4-81f4-97e87b6b660d?from=github-us-tech) |
 | **Waymo** | Research, MS/​PhD – Perception Foundation Models, Intern | Mountain View, CA | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/556d5e4e-e7fc-4fd0-9e0c-d2d17967427f?from=github-us-tech) |
-| **Faire** | Applied AI/​ML Scientist, Intern | San Francisco, CA | Winter 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/7717721c-751a-43ac-acfb-5af3b411ef18?from=github-us-tech) |
 | **JPMorgan Chase** | Risk Modeling Associate Program, Intern | Wilmington, DE<br>Plano, TX<br><sub>+3 more</sub> | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/93aa9682-59d1-453c-91cd-080f86bcc202?from=github-us-tech) |
 | **Lyft** | PhD Machine Learning Software Engineer, Intern | San Francisco, CA | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/faad50b8-b18b-4aff-b411-4f1673f14590?from=github-us-tech) |
 | **General Motors** | Machine Learning – Autonomous Vehicle Validation, Intern | Sunnyvale, CA | Summer 2027 | Oct 4 | [Apply ↗](https://coawp.com/go/c5469a4c-0798-4c21-844d-87849b7e9fe7?from=github-us-tech) |
@@ -524,7 +522,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>31 open roles</sub>
+<sub>30 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -553,7 +551,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Rocket Lab** | Security Analyst, Intern | Albuquerque, NM | Summer 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/ab2140e6-f1de-4ad8-9661-884860086637?from=github-us-tech) |
 | ↳ | Security Analyst, Intern | Albuquerque, NM | Spring 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/cf59d85e-132f-4830-bf71-87c4d79f2c5a?from=github-us-tech) |
 | ↳ | Security Analyst, Intern | Long Beach, CA | Spring 2027 | Sep 16 | [Apply ↗](https://coawp.com/go/43c73768-f2f5-4e91-9971-5bc4e57d192d?from=github-us-tech) |
-| **Texas Instruments** | Information Technology – Security, Intern | Dallas, TX | — | Sep 15 | [Apply ↗](https://coawp.com/go/f4a7b89a-025b-4c38-85e8-497907007835?from=github-us-tech) |
 | **Honeywell Aerospace** | Cyber Security, Intern | United States | Summer 2027 | Aug 31 | [Apply ↗](https://coawp.com/go/0578c7f4-7a43-4064-a4ac-a4d85fc598a7?from=github-us-tech) |
 | **Charles River Associates** | Cyber and Forensic Technology Analyst/​Associate, Intern | Washington, DC | Summer 2027 | Aug 28 | [Apply ↗](https://coawp.com/go/26fa16f6-62d8-432f-ad70-0c1246e84b34?from=github-us-tech) |
 | **Honeywell** | Information Systems, IT, Cyber Eng. & Data Science, Intern | United States | Summer 2027 | Aug 25 | [Apply ↗](https://coawp.com/go/58164139-c715-4127-b66c-d38b80ba1710?from=github-us-tech) |
