@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**619 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**618 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 146 | 9 |
-| [Data & Analytics](#data--analytics) | 120 | 15 |
+| [Data & Analytics](#data--analytics) | 119 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 159 | 5 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 4 |
 | [Cybersecurity](#cybersecurity) | 30 | 2 |
@@ -180,7 +180,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>120 open roles</sub>
+<sub>119 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -284,7 +284,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Ankura** | Disputes & Economics – Financial Services Disputes, Intern | Washington, DC | — | Sep 27 | [Apply ↗](https://coawp.com/go/05c80142-0acc-42ce-89be-057a8a2bb8dc?from=github-us-tech) |
 | ↳ | Disputes & Economics – Financial Services Disputes, Intern | New York City, NY | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/ab71fec0-2161-46c6-bf0d-cec752d7fac6?from=github-us-tech) |
 | **Astera Labs** | Data Analytics, Intern | San Jose, CA | — | Sep 25 | [Apply ↗](https://coawp.com/go/37e99c1c-4aa0-4e00-92f4-192f63acc0f2?from=github-us-tech) |
-| **ICF** | Energy Markets and Policy, Intern | Reston, VA<br>Arlington, VA | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/4363e28c-b35c-4c98-a182-429a1e3779df?from=github-us-tech) |
 | **Cummins** | Sales, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/d368abf1-9c26-4201-868e-f5e0ddc0dacd?from=github-us-tech) |
 | **Ankura** | University – Disputes & Economics, Intern | Los Angeles, CA | — | Sep 22 | [Apply ↗](https://coawp.com/go/f0b552fd-e61b-44bd-ad4c-7a4422d8eb9d?from=github-us-tech) |
 | **Waymo** | PhD, Data Science, Intern | Mountain View, CA | Summer 2027 | Sep 22 | [Apply ↗](https://coawp.com/go/ea5e417f-3985-45c5-9330-09910c7b8246?from=github-us-tech) |
