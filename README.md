@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**624 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**623 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,13 +13,13 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 150 | 17 |
-| [Data & Analytics](#data--analytics) | 120 | 19 |
-| [AI & Machine Learning](#ai--machine-learning) | 159 | 10 |
-| [IT & Infrastructure](#it--infrastructure) | 31 | 5 |
-| [Cybersecurity](#cybersecurity) | 30 | 3 |
-| [Product & Project Management](#product--project-management) | 81 | 5 |
-| [Design](#design) | 53 | 9 |
+| [Software Engineering](#software-engineering) | 150 | 11 |
+| [Data & Analytics](#data--analytics) | 120 | 15 |
+| [AI & Machine Learning](#ai--machine-learning) | 159 | 5 |
+| [IT & Infrastructure](#it--infrastructure) | 30 | 4 |
+| [Cybersecurity](#cybersecurity) | 30 | 2 |
+| [Product & Project Management](#product--project-management) | 81 | 3 |
+| [Design](#design) | 53 | 3 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -481,7 +481,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## IT & Infrastructure
 
-<sub>31 open roles</sub>
+<sub>30 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -502,7 +502,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Cadence** | IT – Techstop Support, Intern | San Jose, CA | 12 months | Nov 4 | [Apply ↗](https://coawp.com/go/a5ace3ac-1303-4609-8477-295524ff9204?from=github-us-tech) |
 | **Ericsson** | Customer Support, Intern | Plano, TX<br><sub>Hybrid</sub> | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/ab7abe70-c739-4bd9-8c06-254f145f047e?from=github-us-tech) |
 | **Heroux-Devtek** | IT, Intern | Livonia, MI | 3 months | Nov 3 | [Apply ↗](https://coawp.com/go/8b8149ee-a3e7-4a19-b969-ae707dc29c22?from=github-us-tech) |
-| **ConocoPhillips** | Information Technology, Intern | Bartlesville, OK<br>Houston, TX<br><sub>+1 more</sub> | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/d505f459-cf11-4731-8374-c2176110cf44?from=github-us-tech) |
 | **Colas Canada** | IT – AI Focus, Intern | Cheyenne, WY | — | Oct 29 | [Apply ↗](https://coawp.com/go/c907c82c-8f58-4b72-acf2-f93e8389bf9e?from=github-us-tech) |
 | **Bosch** | IT Systems Engineering, Intern | Roseville, CA | — | Oct 29 | [Apply ↗](https://coawp.com/go/44b1c845-98ee-4ff3-80bc-17303d6e94c1?from=github-us-tech) |
 | **Watts Water Technologies** | End User & Infrastructure Support, Intern | Andover, MN | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/ece88dcf-6bcc-4b44-885f-d4e453e1fbf6?from=github-us-tech) |
