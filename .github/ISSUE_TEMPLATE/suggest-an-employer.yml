@@ -1,6 +1,6 @@
-name: Suggest an employer
-description: A company hiring interns or co-op students in the US that isn't listed yet.
-title: "Employer: "
+name: Suggest a missing role
+description: A role, or a company hiring interns or co-op students in the US, that isn't listed yet.
+title: "Missing: "
 body:
   - type: input
     id: company
@@ -11,8 +11,8 @@ body:
   - type: input
     id: careers
     attributes:
-      label: Their careers page
-      description: Where they post their own openings.
+      label: Link
+      description: The role's posting, or the company's careers page.
       placeholder: https://
     validations:
       required: true
