@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**623 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**621 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 150 | 11 |
+| [Software Engineering](#software-engineering) | 148 | 10 |
 | [Data & Analytics](#data--analytics) | 120 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 159 | 5 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 4 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>150 open roles</sub>
+<sub>148 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -37,7 +37,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Rivian and Volkswagen Group Technologies** | Software Engineering – Vehicle Controls, Intern | Irvine, CA<br>Palo Alto, CA<br><sub>Remote</sub> | Summer 2027<br><sub>7 or 8 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/f3c294d2-9169-4bbc-8cdf-9e7dd80de923?from=github-us-tech) |
 | ↳ | Software Engineering – Connected Systems, Intern | Irvine, CA<br>Palo Alto, CA<br><sub>Remote</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/49e465ce-15ba-42eb-a615-ed1a86f362e1?from=github-us-tech) |
 | ↳ | Software Engineering – Applications, Intern | Irvine, CA<br>Palo Alto, CA<br><sub>Remote</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d81a25cc-3136-4b7c-b2c4-814b0132179f?from=github-us-tech) |
-| **Staples** | Software Engineer – Product & Pricing Platforms, Intern | Framingham, MA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/65eeace2-43ca-4e61-a82d-daee693a3a7a?from=github-us-tech) |
 | **Minitab** | DevOps Software Engineering, Intern | State College, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/8f2f02cf-3a50-4487-ad07-4038adcdcd1b?from=github-us-tech) |
 | **Ericsson** | Software Engineering, Intern | Plano, TX | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/99853b30-3924-4c77-a296-6c2c70bca8d2?from=github-us-tech) |
 | **Skydio** | Autonomy Engineer – Infrastructure, Systems and Tools, Intern | San Mateo, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/90118d7d-935a-4bd1-8c62-2d61355a3597?from=github-us-tech) |
@@ -90,7 +89,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Wabtec** | Software Engineering, Co-op | Schenectady, NY | Spring 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/381829f3-0f06-4526-b3c3-6804c4f20df0?from=github-us-tech) |
 | **Texas Instruments** | Web Marketing – Front-end Developer, Intern | Dallas, TX | — | Oct 27 | [Apply ↗](https://coawp.com/go/46fb92dd-fd11-4b53-a640-b0c7c585a096?from=github-us-tech) |
 | **Rockwell Automation** | Embedded Software Engineer, Co-op | Milwaukee, WI<br>Mayfield Heights, OH<br><sub>Hybrid</sub> | 7 months | Oct 26 | [Apply ↗](https://coawp.com/go/c13512c7-ba04-4335-90ad-b5a1a34f0db2?from=github-us-tech) |
-| **Schaeffler** | Thermal Management Systems & AI Engineering Tools, Co-op | Troy, MI | — | Oct 25 | [Apply ↗](https://coawp.com/go/462119a7-4d33-449b-8a20-6b1e846c0172?from=github-us-tech) |
 | **Skydio** | Embedded Software Engineer, Intern | San Mateo, CA<br><sub>Remote</sub> | Winter 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/9d91dee6-9337-4103-8ba6-b55b08618b99?from=github-us-tech) |
 | **Waymo** | Software Engineer – ML Frameworks and Efficiency, Intern | Mountain View, CA | Summer 2027 | Oct 23 | [Apply ↗](https://coawp.com/go/a4087661-3179-4591-9e35-e5efb3344c6a?from=github-us-tech) |
 | **MongoDB** | Software Engineering, Intern | Austin, TX | Summer 2027<br><sub>3 months</sub> | Oct 23 | [Apply ↗](https://coawp.com/go/d644fff1-f227-4a12-a4d8-885405de876b?from=github-us-tech) |
