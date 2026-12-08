@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**567 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**566 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Palo Alto and Columbus. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 136 | 9 |
 | [Data & Analytics](#data--analytics) | 110 | 15 |
-| [AI & Machine Learning](#ai--machine-learning) | 142 | 5 |
+| [AI & Machine Learning](#ai--machine-learning) | 141 | 5 |
 | [IT & Infrastructure](#it--infrastructure) | 30 | 4 |
 | [Cybersecurity](#cybersecurity) | 25 | 2 |
 | [Product & Project Management](#product--project-management) | 75 | 3 |
@@ -289,7 +289,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>142 open roles</sub>
+<sub>141 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -356,7 +356,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **John Deere** | Product Engineering, Student | Urbandale, IA | — | Nov 3 | [Apply ↗](https://coawp.com/go/a16ac655-5b12-40ff-87dc-e93cc52b36e3?from=github-us-tech) |
 | **Mosaic** | Artificial Intelligence, Co-op | Tampa, FL | Summer 2027<br><sub>4 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/f8e609a6-f7fa-4f71-b78f-90a3fa83cdfb?from=github-us-tech) |
 | **Microsoft** | Researcher – CoreAI, Intern | Redmond, WA<br>Mountain View, CA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/575e3141-8027-493d-8378-5e8a4e82e7a0?from=github-us-tech) |
-| **CNH Industrial** | AI Engineer, Intern | Tempe, AZ | 4 months | Nov 1 | [Apply ↗](https://coawp.com/go/e9a81b76-e2f8-4174-9b8d-a88b50a091a6?from=github-us-tech) |
 | **Sierra** | Research, Intern | San Francisco, CA | — | Oct 31 | [Apply ↗](https://coawp.com/go/f4f21c51-3790-4a2b-abf8-afc48e58a301?from=github-us-tech) |
 | **Waymo** | PhD Research Scientist, Intern | Mountain View, CA | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/3ed5bc8a-9718-42cd-9b26-9dfd93d6f327?from=github-us-tech) |
 | **Stripe** | PhD Machine Learning Engineer, Intern | San Francisco, CA | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/4a050783-33dc-4c07-ba0c-3e90c51c87ee?from=github-us-tech) |
