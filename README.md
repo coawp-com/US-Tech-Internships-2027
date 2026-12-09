@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**605 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**606 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Needham and Palo Alto. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 149 | 20 |
+| [Software Engineering](#software-engineering) | 150 | 21 |
 | [Data & Analytics](#data--analytics) | 114 | 21 |
 | [AI & Machine Learning](#ai--machine-learning) | 151 | 14 |
 | [IT & Infrastructure](#it--infrastructure) | 31 | 4 |
@@ -25,10 +25,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>149 open roles</sub>
+<sub>150 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **iCapital** | Post-Investments Technology, Intern | New York City, NY | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/68669bc8-1448-427e-aaad-ba5f111f6364?from=github-us-tech) |
 | **Emerson** | Cloud Software Engineering, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/f483f601-9468-46c3-a0a2-ab95de8c277e?from=github-us-tech) |
 | **Mercury** | Software Engineering, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c456db7d-7b46-448b-b88b-5387aeec4ebf?from=github-us-tech) |
 | **Honeywell** | Global Security Software, Intern | Atlanta, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/47307d92-5429-4717-8358-11b5bf40b75b?from=github-us-tech) |
