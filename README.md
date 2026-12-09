@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**563 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**562 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Palo Alto and Columbus. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 136 | 9 |
+| [Software Engineering](#software-engineering) | 135 | 9 |
 | [Data & Analytics](#data--analytics) | 110 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 140 | 5 |
 | [IT & Infrastructure](#it--infrastructure) | 29 | 4 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>136 open roles</sub>
+<sub>135 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -46,7 +46,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Software Engineer – Fullstack Product, Intern | Redmond, WA | — | Dec 1 | [Apply ↗](https://coawp.com/go/a838b3a9-2ff8-42f8-a8bd-7ca778a523d7?from=github-us-tech) |
 | **Leonardo DRS** | Embedded Software Engineer, Intern | Bridgeton, MO | — | Nov 30 | [Apply ↗](https://coawp.com/go/61b996c1-03f4-46a1-b9d3-ad8276d707f3?from=github-us-tech) |
 | **Honeywell** | Software Engineer, Intern | Des Moines, IA | — | Nov 30 | [Apply ↗](https://coawp.com/go/951ff9a2-4e40-4134-b58f-c062fa0b29c7?from=github-us-tech) |
-| **Hubbell** | Engineering – Embedded Systems, Intern | Portsmouth, NH | Summer 2027 | Nov 26 | [Apply ↗](https://coawp.com/go/4d9dbcd5-1f36-4d1b-89ba-992d25b601ee?from=github-us-tech) |
 | **Acuity Brands** | Finance AI Engineering, Intern | Atlanta, GA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/c7ec5fbb-a3a8-466f-90a1-74055020f5be?from=github-us-tech) |
 | **Westinghouse Electric** | Computer Engineering /​ Software Engineering, Intern | Rock Hill, SC | Summer 2027<br><sub>4 months</sub> | Nov 25 | [Apply ↗](https://coawp.com/go/eb59f2af-1251-4d74-8d75-7e536cb6a807?from=github-us-tech) |
 | **IXL Learning** | Software Engineer, Intern | San Mateo, CA | — | Nov 25 | [Apply ↗](https://coawp.com/go/1bdbad35-b719-41c0-9d77-9498c56b6c75?from=github-us-tech) |
