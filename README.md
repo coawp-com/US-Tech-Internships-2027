@@ -13,11 +13,11 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 134 | 9 |
-| [Data & Analytics](#data--analytics) | 110 | 15 |
-| [AI & Machine Learning](#ai--machine-learning) | 139 | 5 |
-| [IT & Infrastructure](#it--infrastructure) | 29 | 4 |
-| [Cybersecurity](#cybersecurity) | 25 | 2 |
+| [Software Engineering](#software-engineering) | 134 | 4 |
+| [Data & Analytics](#data--analytics) | 110 | 12 |
+| [AI & Machine Learning](#ai--machine-learning) | 139 | 2 |
+| [IT & Infrastructure](#it--infrastructure) | 29 | 2 |
+| [Cybersecurity](#cybersecurity) | 25 | 1 |
 | [Product & Project Management](#product--project-management) | 74 | 3 |
 | [Design](#design) | 47 | 3 |
 
