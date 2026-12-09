@@ -13,8 +13,8 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 148 | 19 |
-| [Data & Analytics](#data--analytics) | 114 | 20 |
+| [Software Engineering](#software-engineering) | 149 | 20 |
+| [Data & Analytics](#data--analytics) | 113 | 20 |
 | [AI & Machine Learning](#ai--machine-learning) | 151 | 14 |
 | [IT & Infrastructure](#it--infrastructure) | 31 | 4 |
 | [Cybersecurity](#cybersecurity) | 29 | 5 |
@@ -25,10 +25,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>148 open roles</sub>
+<sub>149 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Emerson** | Cloud Software Engineering, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/f483f601-9468-46c3-a0a2-ab95de8c277e?from=github-us-tech) |
 | **Mercury** | Software Engineering, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c456db7d-7b46-448b-b88b-5387aeec4ebf?from=github-us-tech) |
 | **Honeywell** | Global Security Software, Intern | Atlanta, GA | — | Dec 8 | [Apply ↗](https://coawp.com/go/47307d92-5429-4717-8358-11b5bf40b75b?from=github-us-tech) |
 | **BMW Group (BMW Canada)** | Quality Systems Apex, Co-op | Spartanburg, SC | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/b2e8d841-aa69-479d-b630-32114bd3a3ee?from=github-us-tech) |
@@ -182,7 +183,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>114 open roles</sub>
+<sub>113 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -281,7 +282,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | PhD Data Science, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Oct 1 | [Apply ↗](https://coawp.com/go/1d88e495-d863-434c-a8b1-783b9150ea1c?from=github-us-tech) |
 | **Stripe** | Data Analyst, Intern | New York City, NY | — | Oct 1 | [Apply ↗](https://coawp.com/go/94384411-2e01-4be3-b633-3d3259c7b7d9?from=github-us-tech) |
 | **Stantec** | Data Science – Infrastructure, Intern | Orlando, FL | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/02f4ffef-7fd3-4487-a55c-96033f9f3116?from=github-us-tech) |
-| **Viatris** | Worker, Student | United States<br><sub>Remote</sub> | — | Sep 28 | [Apply ↗](https://coawp.com/go/4951e51c-1898-4df4-9b1a-77db4d4a5ce4?from=github-us-tech) |
 | **Watts Water Technologies** | E-Commerce Analytics & Web, Intern | North Andover, MA<br><sub>Remote</sub> | Summer 2027 | Sep 28 | [Apply ↗](https://coawp.com/go/e59ad397-19aa-45bb-be08-b006938afbf8?from=github-us-tech) |
 | **Astera Labs** | Data Analytics, Intern | San Jose, CA | — | Sep 25 | [Apply ↗](https://coawp.com/go/37e99c1c-4aa0-4e00-92f4-192f63acc0f2?from=github-us-tech) |
 | **Cummins** | Sales, Intern | Columbus, IN<br><sub>Hybrid</sub> | Summer 2027 | Sep 24 | [Apply ↗](https://coawp.com/go/d368abf1-9c26-4201-868e-f5e0ddc0dacd?from=github-us-tech) |
