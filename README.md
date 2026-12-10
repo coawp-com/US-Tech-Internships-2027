@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**595 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**593 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Needham and Palo Alto. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 148 | 20 |
 | [Data & Analytics](#data--analytics) | 116 | 21 |
-| [AI & Machine Learning](#ai--machine-learning) | 146 | 13 |
+| [AI & Machine Learning](#ai--machine-learning) | 144 | 13 |
 | [IT & Infrastructure](#it--infrastructure) | 31 | 2 |
 | [Cybersecurity](#cybersecurity) | 29 | 6 |
 | [Product & Project Management](#product--project-management) | 79 | 8 |
@@ -307,7 +307,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>146 open roles</sub>
+<sub>144 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -333,8 +333,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Texas Instruments** | Machine Learning Research Engineering – Kilby Labs, Intern | Dallas, TX | — | Dec 1 | [Apply ↗](https://coawp.com/go/0c8486a5-75f4-4b86-a0b4-db9563311777?from=github-us-tech) |
 | **Wayve** | MEGA, Intern | Sunnyvale, CA<br><sub>Remote</sub> | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/1a97f5c6-cff1-4dea-9a50-56030ab404a7?from=github-us-tech) |
 | **Grainger Canada** | Applied Machine Learning, Intern | Chicago, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/e9b37481-d039-48fd-8025-6cac7763dde6?from=github-us-tech) |
-| **Spotify** | Research Scientist PhD – Content Platform, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/c4aed47b-0930-4f56-bc18-21880bfac3b3?from=github-us-tech) |
-| ↳ | Research Scientist PhD – Personalization, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/d55d6171-cc92-4312-bb54-c9bfcabeae46?from=github-us-tech) |
 | **Intuitive Surgical** | AI/​ML Engineer, Intern | Sunnyvale, CA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/7bf3b68e-2d6a-4aec-90ca-d7b04b075522?from=github-us-tech) |
 | **Texas Instruments** | Systems Engineering – Edge AI, Intern | Dallas, TX | — | Nov 30 | [Apply ↗](https://coawp.com/go/e1e5b443-42b9-4596-aff2-cfcc7f415925?from=github-us-tech) |
 | **Waymo** | PhD Research – Multimodal LLM, Intern | Mountain View, CA | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/45b7e2fb-7129-4bc5-beba-e8935cfc2648?from=github-us-tech) |
