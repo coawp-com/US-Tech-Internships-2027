@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**590 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**590 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Needham and Palo Alto. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
