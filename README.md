@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**611 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**610 open internships, co-ops and student jobs** in software, data and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Needham and Palo Alto. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -19,7 +19,7 @@ If this list helps, star it so you can find it again and other students can find
 | [IT & Infrastructure](#it--infrastructure) | 31 | 4 |
 | [Cybersecurity](#cybersecurity) | 30 | 6 |
 | [Product & Project Management](#product--project-management) | 80 | 9 |
-| [Design](#design) | 50 | 6 |
+| [Design](#design) | 49 | 6 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -640,7 +640,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>50 open roles</sub>
+<sub>49 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -692,7 +692,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Watts Water Technologies** | Graphic Design, Intern | North Andover, MA<br><sub>Hybrid</sub> | Summer 2027 | Sep 10 | [Apply ↗](https://coawp.com/go/4488c7fb-6abf-46f7-a5fa-a5b8b1652ea8?from=github-us-tech) |
 | **Coinbase** | Product Design, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 8 | [Apply ↗](https://coawp.com/go/4f1b762d-ce0a-4bdb-884e-33d752c82a63?from=github-us-tech) |
 | **DoorDash** | Product Design, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Sep 3 | [Apply ↗](https://coawp.com/go/6f13422b-5576-4bee-a3aa-aba5881dbdb6?from=github-us-tech) |
-| **Human Computer Lab** | Industrial Designer, Intern | San Francisco, CA<br>Toronto, OH<br><sub>Remote</sub> | — | Aug 26 | [Apply ↗](https://coawp.com/go/ee71ee01-ba6b-4eb1-b765-1bcbc6e8d643?from=github-us-tech) |
 | **Interactive Brokers** | UI/​UX Designer, Intern | Greenwich, CT | — | Aug 19 | [Apply ↗](https://coawp.com/go/0438576a-237f-4ab7-b1b2-e8a17ee8b2c4?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
