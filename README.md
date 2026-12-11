@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**672 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**674 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,9 +13,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 158 | 25 |
+| [Software Engineering](#software-engineering) | 159 | 26 |
 | [Data & Analytics](#data--analytics) | 130 | 25 |
-| [AI & Machine Learning](#ai--machine-learning) | 160 | 15 |
+| [AI & Machine Learning](#ai--machine-learning) | 161 | 16 |
 | [IT & Infrastructure](#it--infrastructure) | 40 | 4 |
 | [Cybersecurity](#cybersecurity) | 31 | 4 |
 | [Product & Project Management](#product--project-management) | 98 | 9 |
@@ -25,10 +25,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>158 open roles</sub>
+<sub>159 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Rocket Lab** | Flight Software, Intern | Long Beach, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/68c056ad-85ef-481b-bcae-92ac9bd915a1?from=github-us-tech) |
 | **Genius Sports** | Engineering, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/78ff9f10-0367-4e60-aeb9-0db50d083c2e?from=github-us-tech) |
 | **Planet** | Software Engineer – Enterprise AI, Intern | San Francisco, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/d0b05d30-ddd0-445b-a916-940656af6c52?from=github-us-tech) |
 | **Hologic** | Software Engineer, Co-op | Marlborough, MA | 6 months | Dec 10 | [Apply ↗](https://coawp.com/go/75d8c33b-896c-4b13-b619-189a36013c6c?from=github-us-tech) |
@@ -331,10 +332,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>160 open roles</sub>
+<sub>161 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Boehringer Ingelheim Canada** | PKPD Modeling Group – Drug Discovery Sciences, Intern | Ridgefield, CT | — | Dec 10 | [Apply ↗](https://coawp.com/go/d5a80205-7b66-408d-a13d-437dc871994e?from=github-us-tech) |
 | **Waymo** | Vehicle Dynamics Modeling and Simulation, Intern | Mountain View, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/b7e61052-18eb-4d2e-a934-a3c16727fbb9?from=github-us-tech) |
 | **Bosch** | A.I. Integration, Intern | Albion, IN | — | Dec 10 | [Apply ↗](https://coawp.com/go/4a49e340-738a-4c2f-8652-530fae544eaf?from=github-us-tech) |
 | **iCapital** | AI, Intern | New York City, NY | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/afdcb249-05ee-4054-9ccf-dcfa3f3aa200?from=github-us-tech) |
