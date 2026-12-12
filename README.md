@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [AI & Machine Learning](#ai--machine-learning) | 161 | 16 |
 | [IT & Infrastructure](#it--infrastructure) | 40 | 4 |
 | [Cybersecurity](#cybersecurity) | 31 | 4 |
-| [Product & Project Management](#product--project-management) | 98 | 10 |
+| [Product & Project Management](#product--project-management) | 98 | 9 |
 | [Design](#design) | 54 | 6 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
