@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**706 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**708 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,25 +13,24 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 172 | 29 |
-| [Data & Analytics](#data--analytics) | 135 | 28 |
+| [Software Engineering](#software-engineering) | 171 | 28 |
+| [Data & Analytics](#data--analytics) | 137 | 28 |
 | [AI & Machine Learning](#ai--machine-learning) | 166 | 19 |
 | [IT & Infrastructure](#it--infrastructure) | 43 | 4 |
 | [Cybersecurity](#cybersecurity) | 36 | 4 |
 | [Product & Project Management](#product--project-management) | 99 | 10 |
-| [Design](#design) | 55 | 7 |
+| [Design](#design) | 56 | 7 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>172 open roles</sub>
+<sub>171 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Rocket Lab** | Flight Software, Intern | Long Beach, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/68c056ad-85ef-481b-bcae-92ac9bd915a1?from=github-us-tech) |
 | **Genius Sports** | Engineering, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/78ff9f10-0367-4e60-aeb9-0db50d083c2e?from=github-us-tech) |
-| **Planet** | Software Engineer – Enterprise AI, Intern | San Francisco, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/d0b05d30-ddd0-445b-a916-940656af6c52?from=github-us-tech) |
 | **Hologic** | Software Engineer, Co-op | Marlborough, MA | 6 months | Dec 10 | [Apply ↗](https://coawp.com/go/75d8c33b-896c-4b13-b619-189a36013c6c?from=github-us-tech) |
 | **Cintas** | IT Engineer – Customer Channels, Intern | Mason, OH | — | Dec 10 | [Apply ↗](https://coawp.com/go/06420794-88cb-4cc6-ad56-873f4a9ce933?from=github-us-tech) |
 | **Motorola Solutions** | Software Engineer – Cybersecurity Services, Intern | Missouri<br>United States<br><sub>+18 more</sub> | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/00267686-b917-4b0c-a121-b0aba60e8a5e?from=github-us-tech) |
@@ -206,7 +205,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>135 open roles</sub>
+<sub>137 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -253,6 +252,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Volvo Group (Nova Bus, Prevost, Volvo Trucks Canada)** | Business Control, Intern | Greensboro, NC | Spring 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/1a0c04c4-95a8-45e6-9341-f1afb504fe3c?from=github-us-tech) |
 | **Capital One** | Data Science, Intern | McLean, VA<br>Cambridge, MA<br><sub>+6 more</sub> | Summer 2027<br><sub>3 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/f19ae4fe-7ded-46ab-a183-62bbaa0b229c?from=github-us-tech) |
 | ↳ | Data Science, Intern | McLean, VA<br>Cambridge, MA<br><sub>+6 more</sub> | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/5644d67d-ae6f-4d2a-8e5f-c795cda3d18f?from=github-us-tech) |
+| **Live Nation** | Strategy and Analytics, Intern | Beverly Hills, CA | Spring 2027<br><sub>3 months</sub> | Nov 29 | [Apply ↗](https://coawp.com/go/67c426d3-548b-4185-ae38-17099bd43285?from=github-us-tech) |
 | **Travelers** | Data Science Leadership Development Program (DSLDP), Intern | Hartford, CT<br>Saint Paul, MN<br><sub>Hybrid</sub> | — | Nov 29 | [Apply ↗](https://coawp.com/go/fceac58e-9fa0-4416-98ad-ed9081bfd3d0?from=github-us-tech) |
 | **CN** | Market Analyst – Automotive, Intern | Troy, MI | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/4bed0d96-2f64-4f79-b88c-6488ebc1c93e?from=github-us-tech) |
 | ↳ | Mechanical Locomotive, Intern | Homewood, IL<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Nov 26 | [Apply ↗](https://coawp.com/go/b8b9ba0d-f4bf-455d-8bcb-01c83d71051e?from=github-us-tech) |
@@ -310,6 +310,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Travelers** | BI&A Leadership Development Program – Geospatial, Intern | Hartford, CT<br>Saint Paul, MN<br><sub>Hybrid</sub> | — | Oct 25 | [Apply ↗](https://coawp.com/go/dcf37f4f-051e-402e-8e3c-55bc33ecbe85?from=github-us-tech) |
 | ↳ | BI&A Leadership Development Program, Intern | Hartford, CT<br>Saint Paul, MN<br><sub>Hybrid</sub> | — | Oct 25 | [Apply ↗](https://coawp.com/go/096e958c-2585-4024-a4d8-dd8643afa687?from=github-us-tech) |
 | ↳ | Decision Science – Marketing & Communications, Intern | Hartford, CT<br><sub>Hybrid</sub> | — | Oct 25 | [Apply ↗](https://coawp.com/go/d41407d7-b8ff-4b89-8cf3-291892b5a106?from=github-us-tech) |
+| **Live Nation** | Venue Analytics, Intern | Chicago, IL | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/c98212e8-6d9d-428c-b9c1-660d7489bfe6?from=github-us-tech) |
 | **Rivian and Volkswagen Group Technologies** | Data Engineering – AI & Analytics, Intern | Palo Alto, CA<br>Irvine, CA<br><sub>Remote</sub> | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/71d5340a-f0fa-4d31-83fe-92090eb2482b?from=github-us-tech) |
 | **Schaeffler** | Pricing, Co-op | Fort Mill, SC | — | Oct 20 | [Apply ↗](https://coawp.com/go/3d5a5a33-9aaa-4afe-a075-370b7f28aa14?from=github-us-tech) |
 | **Danaher (Cytiva, Precision NanoSystems)** | Data Governance, Intern | Logan, UT | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/cd6cb484-c3ad-4491-90d3-9d89cf00fd79?from=github-us-tech) |
@@ -730,7 +731,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>55 open roles</sub>
+<sub>56 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -753,6 +754,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Bosch** | Digital Design – AI + Automation, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/4ea7107c-8ef9-4656-92f1-42fabdd33070?from=github-us-tech) |
 | ↳ | Video Production – AI & Automation, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/fe7d501b-5d9a-4e36-9b6e-d9c457772153?from=github-us-tech) |
 | **AECOM** | Interior Design, Intern | Chicago, IL<br><sub>Hybrid</sub> | Winter 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/03a5f232-1c1e-4e0b-a2a3-9dae8238980f?from=github-us-tech) |
+| **Live Nation** | Creative Design, Intern | Beverly Hills, CA | Spring 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/8f0b26b9-7950-4357-b88e-332811f90a87?from=github-us-tech) |
 | **Hubbell** | Product Marketing – UX Design, Intern | St. Louis, MO | Summer 2027 | Nov 28 | [Apply ↗](https://coawp.com/go/7e457b99-e92c-40a5-80fc-486ab6b3b354?from=github-us-tech) |
 | **AECOM** | Graphic Design, Intern | Philadelphia, PA<br><sub>Hybrid</sub> | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/2f8a8516-2b98-4842-a787-418da4bdfb68?from=github-us-tech) |
 | ↳ | Graphic Design, Intern | Los Angeles, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/0f6b28eb-1727-434b-aca4-a8913aaa9965?from=github-us-tech) |
