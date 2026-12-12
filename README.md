@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**670 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**669 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, Sunnyvale and San Jose. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -18,7 +18,7 @@ If this list helps, star it so you can find it again and other students can find
 | [AI & Machine Learning](#ai--machine-learning) | 161 | 16 |
 | [IT & Infrastructure](#it--infrastructure) | 40 | 4 |
 | [Cybersecurity](#cybersecurity) | 31 | 4 |
-| [Product & Project Management](#product--project-management) | 99 | 10 |
+| [Product & Project Management](#product--project-management) | 98 | 10 |
 | [Design](#design) | 54 | 6 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -587,7 +587,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>99 open roles</sub>
+<sub>98 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -607,7 +607,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **HPE** | Project Management, Intern | Spring, TX | — | Dec 1 | [Apply ↗](https://coawp.com/go/edd2c3e0-351e-4a35-b7e8-34b7d57e9070?from=github-us-tech) |
 | **Rivian and Volkswagen Group Technologies** | Technical Program Management, Intern | Palo Alto, CA<br>Irvine, CA<br><sub>Remote</sub> | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/358fcf73-04ef-464e-ae24-1c1fec935c31?from=github-us-tech) |
 | **Honeywell** | Project Controls, Intern | Rosemont, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/fcbb5aaa-fac4-48ed-8258-137220ea3d81?from=github-us-tech) |
-| **Kiewit** | Scheduler, Intern | Lenexa, KS | Summer 2027 | Nov 26 | [Apply ↗](https://coawp.com/go/edffe3a7-a6ba-4216-a0f5-d16e9975302b?from=github-us-tech) |
 | **Acuity Brands** | Finance AI Product Management, Intern | Atlanta, GA | — | Nov 25 | [Apply ↗](https://coawp.com/go/7d4e7893-c36a-4e87-a6a8-044c11bdb1e3?from=github-us-tech) |
 | ↳ | Product Management – Technology, Intern | Conyers, GA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/058395f7-4d05-495a-a8ec-097045bb6c73?from=github-us-tech) |
 | **Snowflake** | Product Management, Intern | Menlo Park, CA | Summer 2027<br><sub>3 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/1e742ef4-9195-46bc-8a1f-6543e8a73dc4?from=github-us-tech) |
