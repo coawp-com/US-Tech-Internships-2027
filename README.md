@@ -14,11 +14,11 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 188 | 16 |
-| [Data & Analytics](#data--analytics) | 147 | 14 |
+| [Data & Analytics](#data--analytics) | 147 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 175 | 9 |
 | [IT & Infrastructure](#it--infrastructure) | 47 | 1 |
 | [Cybersecurity](#cybersecurity) | 36 | 2 |
-| [Product & Project Management](#product--project-management) | 114 | 9 |
+| [Product & Project Management](#product--project-management) | 114 | 11 |
 | [Design](#design) | 60 | 2 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -226,6 +226,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | Operations – SAP Data Analytics, Intern | St. Louis, MO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/7e6acf15-d3d3-4fe9-925c-fd5b8345e02b?from=github-us-tech) |
+| ↳ | Operations – Supply Chain & Manufacturing Analytics, Intern | Portsmouth, NH | Summer 2027<br><sub>3 months</sub> | Dec 13 | [Apply ↗](https://coawp.com/go/454a557a-a732-45f6-a975-8dbcb75bc472?from=github-us-tech) |
 | **Planet** | Space Operations – Collection Planning, Intern | San Francisco, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/42a15cf2-4298-4f46-a917-3620f798f9e7?from=github-us-tech) |
 | **Nabors** | Procurement & Supply Chain, Intern | Houston, TX | — | Dec 11 | [Apply ↗](https://coawp.com/go/a54563a5-16dc-406e-92d9-c83586ba7ba2?from=github-us-tech) |
 | **Skydio** | Wireless Hardware Engineer, Intern | San Mateo, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/47aa2a75-b610-450c-9f18-ca9b8cefff20?from=github-us-tech) |
@@ -301,8 +303,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Lumentum** | Data Science & Analytics, Intern | San Jose, CA | — | Nov 15 | [Apply ↗](https://coawp.com/go/2c7d64ec-9b09-4ea4-93d0-9a9f3620d29c?from=github-us-tech) |
 | **TransUnion** | Data Analysis, Intern | Chicago, IL | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/62d79106-87a9-4a0a-b80b-53a0a7f21818?from=github-us-tech) |
 | **Zoetis** | Information Technology – Veterinary Medicine R&D, Intern | Kalamazoo, MI | — | Nov 15 | [Apply ↗](https://coawp.com/go/20ff9e93-3149-48de-8003-bf6ddfd6dbc3?from=github-us-tech) |
-| **Hubbell** | Operations – SAP Data Analytics, Intern | St. Louis, MO | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/7e6acf15-d3d3-4fe9-925c-fd5b8345e02b?from=github-us-tech) |
-| ↳ | Operations – Supply Chain & Manufacturing Analytics, Intern | Portsmouth, NH | Summer 2027<br><sub>3 months</sub> | Nov 14 | [Apply ↗](https://coawp.com/go/454a557a-a732-45f6-a975-8dbcb75bc472?from=github-us-tech) |
 | **John Deere** | Data Science and Analytics, Student | Austin, TX | — | Nov 14 | [Apply ↗](https://coawp.com/go/9920b7df-b5fe-494e-85f0-f140df2f79a4?from=github-us-tech) |
 | ↳ | Part-Time Process Automation, Student | Greeneville, TN | — | Nov 14 | [Apply ↗](https://coawp.com/go/f77b1050-5dea-4a01-93f1-0153fc215ae5?from=github-us-tech) |
 | **Addepar** | Product Analyst – Navigator, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/47cd73e1-3b71-4723-bc86-d911a3bdfbd5?from=github-us-tech) |
@@ -667,6 +667,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | Engineering – PLM Transformation, Intern | Manchester, NH | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/36a72537-64ea-44da-8a6b-8392281b540c?from=github-us-tech) |
+| ↳ | Project Management, Intern | Solon, OH | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/6d614080-4a03-485a-bff4-46bf381eecb7?from=github-us-tech) |
 | **Pinterest** | Product Manager, Intern | San Francisco, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/f04282f0-0816-48ba-8f9b-712b15b49d4c?from=github-us-tech) |
 | **Dell** | Product Management Graduate, Intern | Round Rock, TX | — | Dec 11 | [Apply ↗](https://coawp.com/go/75fdca24-c34f-4e84-a75c-520af6d8fa10?from=github-us-tech) |
 | **Parsons** | Business – Project Management, Intern | United States<br><sub>Remote</sub> | — | Dec 10 | [Apply ↗](https://coawp.com/go/27c70835-5011-452a-aba6-294c4c3be51e?from=github-us-tech) |
@@ -715,8 +717,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **HPE** | Go-to-Market Project Manager, Intern | Spring, TX | — | Nov 15 | [Apply ↗](https://coawp.com/go/4c711ffb-0a4c-433f-8abf-a466608d2c02?from=github-us-tech) |
 | **Zoetis** | Global Commercial ZTD, Intern | Parsippany, NJ | — | Nov 15 | [Apply ↗](https://coawp.com/go/7c99e627-411c-4961-b14c-56cb1338bbc1?from=github-us-tech) |
 | **Amrize (Lafarge Canada)** | Project Management, Intern | Hubbard, TX | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/6df76038-6e91-4975-bd73-88410349d33e?from=github-us-tech) |
-| **Hubbell** | Engineering – PLM Transformation, Intern | Manchester, NH | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/36a72537-64ea-44da-8a6b-8392281b540c?from=github-us-tech) |
-| ↳ | Project Management, Intern | Solon, OH | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/6d614080-4a03-485a-bff4-46bf381eecb7?from=github-us-tech) |
 | **Gentex** | Business Systems, Intern | Holland, MI | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/eb711787-2cd0-48c3-962a-74cf580b4831?from=github-us-tech) |
 | **Schweitzer Engineering Laboratories** | Project Coordinator, Intern | Plymouth, MI<br>Houston, TX<br><sub>+1 more</sub> | — | Nov 11 | [Apply ↗](https://coawp.com/go/af2a7467-375b-47ae-ab8f-625d9bc5e7c0?from=github-us-tech) |
 | **Cummins** | Information Technology, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Nov 11 | [Apply ↗](https://coawp.com/go/542fb34c-6c7e-4976-aa6d-32ceb603e570?from=github-us-tech) |
