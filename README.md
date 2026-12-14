@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**767 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**766 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Mountain View, San Francisco, San Jose and Chicago. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 188 | 16 |
+| [Software Engineering](#software-engineering) | 187 | 16 |
 | [Data & Analytics](#data--analytics) | 147 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 175 | 9 |
 | [IT & Infrastructure](#it--infrastructure) | 47 | 1 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>188 open roles</sub>
+<sub>187 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -71,7 +71,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Skydio** | Autonomy Engineer – Infrastructure, Systems and Tools, Intern | San Mateo, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/90118d7d-935a-4bd1-8c62-2d61355a3597?from=github-us-tech) |
 | **Interactive Brokers** | Web Applications – Marketing, Intern | Greenwich, CT | — | Dec 1 | [Apply ↗](https://coawp.com/go/ae30c63a-89b7-4f82-b3b7-e2452e8b033b?from=github-us-tech) |
 | **Robinhood** | Software Engineering – iOS, Intern | Menlo Park, CA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/72f44b18-61d7-4398-b4d9-4703b8848802?from=github-us-tech) |
-| **Leonardo DRS** | Embedded Software Engineer, Intern | Bridgeton, MO | — | Nov 30 | [Apply ↗](https://coawp.com/go/61b996c1-03f4-46a1-b9d3-ad8276d707f3?from=github-us-tech) |
 | **Honeywell** | Software Engineer, Intern | Des Moines, IA | — | Nov 30 | [Apply ↗](https://coawp.com/go/951ff9a2-4e40-4134-b58f-c062fa0b29c7?from=github-us-tech) |
 | **RTX (Pratt & Whitney, Collins)** | Spectrum Dominance, Intern | Arlington, VA | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/9122c0e4-5a8a-41d0-9781-f9a8355198b5?from=github-us-tech) |
 | **Acuity Brands** | Finance AI Engineering, Intern | Atlanta, GA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/c7ec5fbb-a3a8-466f-90a1-74055020f5be?from=github-us-tech) |
@@ -692,7 +691,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Rivian and Volkswagen Group Technologies** | Technical Program Management, Intern | Palo Alto, CA<br>Irvine, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/358fcf73-04ef-464e-ae24-1c1fec935c31?from=github-us-tech) |
 | **Honeywell** | Project Controls, Intern | Rosemont, IL | — | Nov 30 | [Apply ↗](https://coawp.com/go/fcbb5aaa-fac4-48ed-8258-137220ea3d81?from=github-us-tech) |
 | **Acuity Brands** | Finance AI Product Management, Intern | Atlanta, GA | — | Nov 25 | [Apply ↗](https://coawp.com/go/7d4e7893-c36a-4e87-a6a8-044c11bdb1e3?from=github-us-tech) |
-| ↳ | Product Management – Technology, Intern | Conyers, GA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/058395f7-4d05-495a-a8ec-097045bb6c73?from=github-us-tech) |
+| ↳ | Product Management – Technology, Intern | Atlanta, GA | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/058395f7-4d05-495a-a8ec-097045bb6c73?from=github-us-tech) |
 | **Snowflake** | Product Management, Intern | Menlo Park, CA | Summer 2027<br><sub>3 months</sub> | Nov 24 | [Apply ↗](https://coawp.com/go/1e742ef4-9195-46bc-8a1f-6543e8a73dc4?from=github-us-tech) |
 | **Intuitive Surgical** | Product Management MBA, Intern | Sunnyvale, CA | — | Nov 24 | [Apply ↗](https://coawp.com/go/b1f33c26-ca5b-4fe8-a646-a77c3133f053?from=github-us-tech) |
 | **Veolia** | Project Management Office, Co-op | Boston, MA<br><sub>Hybrid</sub> | — | Nov 24 | [Apply ↗](https://coawp.com/go/3a886dad-586a-41bf-9acc-58da9e3fdd30?from=github-us-tech) |
