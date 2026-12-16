@@ -219,6 +219,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Philadelphia** | H.O.M.E Optimization, Intern | Philadelphia, PA | Spring 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/2abb47ee-b333-4247-93cb-3450b788eb9f?from=github-us-tech) |
 | **Star Mountain Capital** | Portfolio Reporting, Intern | Tampa, FL | — | Dec 15 | [Apply ↗](https://coawp.com/go/58c5a8a2-a747-43ac-84b2-053585d126c7?from=github-us-tech) |
 | **Mastronardi Produce** | Environmental, Social, and Governance, Intern | Livonia, MI | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/7282eabf-9845-4802-84c8-b4df964ad59e?from=github-us-tech) |
 | **Milliman** | Healthcare Policy Analyst, Intern | New York City, NY | Winter 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/d23cfe30-3389-4965-b14a-0b515308dc37?from=github-us-tech) |
@@ -244,7 +245,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | MBA Global Pricing & Product Reporting Analytics, Intern | New York City, NY | — | Dec 12 | [Apply ↗](https://coawp.com/go/67e1a53b-4c0d-4034-9d02-a71d821cbf01?from=github-us-tech) |
 | **Planet** | Space Operations – Collection Planning, Intern | San Francisco, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/42a15cf2-4298-4f46-a917-3620f798f9e7?from=github-us-tech) |
 | **Nabors** | Procurement & Supply Chain, Intern | Houston, TX | — | Dec 11 | [Apply ↗](https://coawp.com/go/a54563a5-16dc-406e-92d9-c83586ba7ba2?from=github-us-tech) |
-| **City of Philadelphia** | H.O.M.E Optimization, Intern | Philadelphia, PA | Spring 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/22c2a3ff-0fb1-417d-9db8-417f38e753bc?from=github-us-tech) |
 | **General Dynamics Mission Systems** | Enterprise Software Asset Management Data Quality, Intern | Scottsdale, AZ<br>McLeansville, NC<br><sub>+2 more</sub> | — | Dec 11 | [Apply ↗](https://coawp.com/go/dd7dd0e3-1bf4-4266-b247-f0d3a050269f?from=github-us-tech) |
 | **Indianapolis Colts** | Business Analytics, Intern | Indianapolis, IN | — | Dec 11 | [Apply ↗](https://coawp.com/go/1fda5a4e-8a55-4d1c-9762-c448ecd789fd?from=github-us-tech) |
 | **Philadelphia Gas Works** | Engineering Services – Data Science, Intern | Philadelphia, PA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/ed63e12b-f70c-4db5-8218-17aef74065ac?from=github-us-tech) |
