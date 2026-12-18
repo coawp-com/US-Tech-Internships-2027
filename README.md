@@ -13,19 +13,19 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 411 | 51 |
-| [Data & Analytics](#data--analytics) | 287 | 40 |
+| [Software Engineering](#software-engineering) | 410 | 51 |
+| [Data & Analytics](#data--analytics) | 288 | 41 |
 | [AI & Machine Learning](#ai--machine-learning) | 283 | 39 |
 | [IT & Infrastructure](#it--infrastructure) | 88 | 11 |
 | [Cybersecurity](#cybersecurity) | 77 | 10 |
-| [Product & Project Management](#product--project-management) | 207 | 17 |
-| [Design](#design) | 138 | 15 |
+| [Product & Project Management](#product--project-management) | 206 | 17 |
+| [Design](#design) | 139 | 15 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>The newest 181 of 411</sub>
+<sub>The newest 181 of 410</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -215,11 +215,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 181 of 287</sub>
+<sub>The newest 181 of 288</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Pika** | Growth Analytics – Applied AI, Intern | Palo Alto, CA | Winter 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/dc7f5a4c-cb2b-45da-ab36-97a22701624a?from=github-us-tech) |
+| **The State Bar of California** | Tech – Office of Chief Trial Counsel, Intern | Los Angeles, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/11dc517c-0e4a-484d-b57e-2598cc826374?from=github-us-tech) |
 | **Roblox** | Analytics Data Product, Intern | San Mateo, CA | — | Dec 17 | [Apply ↗](https://coawp.com/go/99966b56-c536-4d8c-abf0-437b7aa98708?from=github-us-tech) |
 | **Whisker** | Consumer Insights, Intern | Auburn Hills, MI | 4 months | Dec 17 | [Apply ↗](https://coawp.com/go/e1b39082-233a-42d8-b9b1-559eaa1990bb?from=github-us-tech) |
 | **Honeywell** | Cybersecurity Data Engineering & AI/​Analytics, Intern | Charlotte, NC | — | Dec 17 | [Apply ↗](https://coawp.com/go/36237dfc-505d-4463-b48c-2d02fd8aac56?from=github-us-tech) |
@@ -399,7 +400,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **State Street** | Workplace Technology Analyst, Intern | Quincy, MA | 6 months | Nov 23 | [Apply ↗](https://coawp.com/go/4484bef6-e528-4af2-9ec2-b21ea823a006?from=github-us-tech) |
 | **Capital Technology Group** | Data Engineering and Data Science, Intern | Silver Spring, MD<br><sub>Hybrid</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/143eb8a3-d2b9-4f64-a0d4-6318490f6c5a?from=github-us-tech) |
 | **Molina Healthcare** | Healthcare Quality Analytics, Intern | Michigan | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/e03347d2-1167-46dc-87a4-aeecb8b4dee8?from=github-us-tech) |
-| **HighTower Advisors** | Client Reporting, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/4c95ccdd-4fd3-473c-99a1-915f2dc45836?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -778,7 +778,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>The newest 181 of 207</sub>
+<sub>The newest 181 of 206</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -912,7 +912,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Nabors** | IT PMO, Intern | Houston, TX | — | Nov 16 | [Apply ↗](https://coawp.com/go/b1f9901f-ebc6-4d66-bcb6-4006f85b9b33?from=github-us-tech) |
 | **Nokia** | New Product Introduction (NPI) Specialist, Co-op | United States | Summer 2027<br><sub>4 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/3dccb51e-dbbd-4584-a192-39076f3c7b5b?from=github-us-tech) |
 | **Duetti** | Product, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/4613a945-0990-44a1-96b4-3fbd9286d565?from=github-us-tech) |
-| **GM Financial** | Product Owner, Intern | Arlington, TX<br><sub>Hybrid</sub> | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/1edf6ed0-5fff-4da7-974b-414cdb10206d?from=github-us-tech) |
 | **Addepar** | Technical Product Management, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/6182222a-5e3f-4976-abec-fb9db24d240b?from=github-us-tech) |
 | **HPE** | Go-to-Market Project Manager, Intern | Spring, TX | — | Nov 15 | [Apply ↗](https://coawp.com/go/4c711ffb-0a4c-433f-8abf-a466608d2c02?from=github-us-tech) |
 | **Zoetis** | Global Commercial ZTD, Intern | Parsippany, NJ | — | Nov 15 | [Apply ↗](https://coawp.com/go/7c99e627-411c-4961-b14c-56cb1338bbc1?from=github-us-tech) |
@@ -963,12 +962,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Product Management, Intern | San Diego, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/7492117c-5bfd-4881-bacd-f89ffd7890dd?from=github-us-tech) |
 | **Waymo** | MBA Salesforce Product Owner, Intern | Los Angeles, CA | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/1417cc08-4cc4-4cba-8f75-6d2db3e9eb44?from=github-us-tech) |
 | **Honeywell Aerospace** | Intern (Bachelor's) - Spring Co-Op | Phoenix, AZ | — | Sep 15 | [Apply ↗](https://coawp.com/go/3bfceea8-4951-438a-921e-8f37d1371673?from=github-us-tech) |
+| **IKO** | Project Management, Intern | Ironton, MO | 12 months | Sep 14 | [Apply ↗](https://coawp.com/go/a4b07c76-62b9-4461-8442-79e2179aea5e?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
 ## Design
 
-<sub>138 open roles</sub>
+<sub>139 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1020,6 +1020,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Toho International** | Graphic Design, Intern | New York City, NY | Winter 2027<br><sub>8 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/c15eba64-bb87-4c11-a3c0-ea7479aa6dd7?from=github-us-tech) |
 | **BWBR ARCHITECTS** | Interior Design, Intern | Saint Paul, MN | Spring 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/2d96b07c-aa8e-41a6-80f7-ec22f8185915?from=github-us-tech) |
 | **Kimley-Horn** | Landscape Architecture, Intern | Woodstock, GA | — | Dec 7 | [Apply ↗](https://coawp.com/go/ef2c43be-060c-4c2b-9e06-84591f73a301?from=github-us-tech) |
+| **Blue Cross Blue Shield of Massa…** | Graphic Design, Intern | Boston, MA | — | Dec 6 | [Apply ↗](https://coawp.com/go/073f32c5-6a94-437d-8ad9-db40c4b273e7?from=github-us-tech) |
 | **BMW Group (BMW Canada)** | IT Communications and Graphics Design, Intern | Greenville, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/14feec8a-4511-405c-b2b2-f89fae410568?from=github-us-tech) |
 | **PCL Construction** | Marketing, Intern | Phoenix, AZ | — | Dec 6 | [Apply ↗](https://coawp.com/go/d7073ba9-e652-430f-9e0d-17244ab913c3?from=github-us-tech) |
 | **RAVE Aerospace** | Passenger Experience, Intern | Brea, CA | — | Dec 6 | [Apply ↗](https://coawp.com/go/b300f35a-56d3-43a4-9e2c-67b5d1c8f06e?from=github-us-tech) |
@@ -1113,7 +1114,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 464 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 463 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
