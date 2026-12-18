@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,492 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,491 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Francisco, Mountain View, Chicago and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 411 | 51 |
-| [Data & Analytics](#data--analytics) | 288 | 41 |
+| [Data & Analytics](#data--analytics) | 287 | 40 |
 | [AI & Machine Learning](#ai--machine-learning) | 283 | 39 |
 | [IT & Infrastructure](#it--infrastructure) | 88 | 11 |
 | [Cybersecurity](#cybersecurity) | 77 | 10 |
@@ -215,13 +215,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 181 of 288</sub>
+<sub>The newest 181 of 287</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Pika** | Growth Analytics – Applied AI, Intern | Palo Alto, CA | Winter 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/dc7f5a4c-cb2b-45da-ab36-97a22701624a?from=github-us-tech) |
 | **Roblox** | Analytics Data Product, Intern | San Mateo, CA | — | Dec 17 | [Apply ↗](https://coawp.com/go/99966b56-c536-4d8c-abf0-437b7aa98708?from=github-us-tech) |
-| **Corsair** | Data Scientist, Intern | Milpitas, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/f05d355b-90c5-4d3c-be54-b31d787d04ec?from=github-us-tech) |
 | **Whisker** | Consumer Insights, Intern | Auburn Hills, MI | 4 months | Dec 17 | [Apply ↗](https://coawp.com/go/e1b39082-233a-42d8-b9b1-559eaa1990bb?from=github-us-tech) |
 | **Honeywell** | Cybersecurity Data Engineering & AI/​Analytics, Intern | Charlotte, NC | — | Dec 17 | [Apply ↗](https://coawp.com/go/36237dfc-505d-4463-b48c-2d02fd8aac56?from=github-us-tech) |
 | **City of Philadelphia** | Policy and Analysis, Intern | Philadelphia, PA | Spring 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/3980c8e1-7c7e-47f4-a76d-5ad9e15e0157?from=github-us-tech) |
@@ -400,6 +399,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **State Street** | Workplace Technology Analyst, Intern | Quincy, MA | 6 months | Nov 23 | [Apply ↗](https://coawp.com/go/4484bef6-e528-4af2-9ec2-b21ea823a006?from=github-us-tech) |
 | **Capital Technology Group** | Data Engineering and Data Science, Intern | Silver Spring, MD<br><sub>Hybrid</sub> | — | Nov 23 | [Apply ↗](https://coawp.com/go/143eb8a3-d2b9-4f64-a0d4-6318490f6c5a?from=github-us-tech) |
 | **Molina Healthcare** | Healthcare Quality Analytics, Intern | Michigan | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/e03347d2-1167-46dc-87a4-aeecb8b4dee8?from=github-us-tech) |
+| **HighTower Advisors** | Client Reporting, Intern | Chicago, IL | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/4c95ccdd-4fd3-473c-99a1-915f2dc45836?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1113,7 +1113,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 465 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 464 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
