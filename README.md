@@ -13,9 +13,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 416 | 70 |
+| [Software Engineering](#software-engineering) | 417 | 71 |
 | [Data & Analytics](#data--analytics) | 299 | 44 |
-| [AI & Machine Learning](#ai--machine-learning) | 286 | 45 |
+| [AI & Machine Learning](#ai--machine-learning) | 285 | 45 |
 | [IT & Infrastructure](#it--infrastructure) | 87 | 11 |
 | [Cybersecurity](#cybersecurity) | 78 | 11 |
 | [Product & Project Management](#product--project-management) | 206 | 22 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 182 of 416</sub>
+<sub>The newest 182 of 417</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -46,6 +46,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Test Automation Engineer, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/245cf21b-f490-498c-8ce5-6116013d1c93?from=github-us-tech) |
 | **Oil Dri** | Application Delivery, Intern | Chicago, IL | — | Dec 18 | [Apply ↗](https://coawp.com/go/7c886137-baf2-4e9f-a687-b15567380da0?from=github-us-tech) |
 | **7-Eleven** | Software Engineer, Intern | Sumter, SC | — | Dec 17 | [Apply ↗](https://coawp.com/go/dc9f7149-d3d5-4780-b736-ddf0a904225d?from=github-us-tech) |
+| **Crane** | Software Engineer, Intern | Saddle Brook, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/b9bcc28c-3bb6-41c5-ad1f-ab6bbc80a15a?from=github-us-tech) |
 | **Investure** | Software Engineer, Intern | Charlottesville, VA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/38c3e602-f95a-4371-9ef0-41b9db46d4d8?from=github-us-tech) |
 | **Westinghouse Electric** | Computer Engineering /​ Software Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/702e4c97-1e57-47a0-8b82-bc780eaae266?from=github-us-tech) |
 | **Prophet** | Software Engineer – AI Foundry & Digital Growth, Intern | New York City, NY | — | Dec 17 | [Apply ↗](https://coawp.com/go/e0f71397-b670-464c-8b97-5056fb7aa59b?from=github-us-tech) |
@@ -210,7 +211,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Pacific Defense** | Software Engineering, Intern | Mukilteo, WA | — | Dec 2 | [Apply ↗](https://coawp.com/go/9f91876e-f2c8-4e0c-859c-894c7b46c64f?from=github-us-tech) |
 | **Podium** | Software Engineering, Intern | Lehi, UT | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/c10290f2-e136-41da-a6cf-223d9897aae4?from=github-us-tech) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering – Applications, Intern | Irvine, CA<br>Palo Alto, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d81a25cc-3136-4b7c-b2c4-814b0132179f?from=github-us-tech) |
-| **Minitab** | DevOps Software Engineering, Intern | State College, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/8f2f02cf-3a50-4487-ad07-4038adcdcd1b?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -407,7 +407,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 182 of 286</sub>
+<sub>The newest 182 of 285</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
