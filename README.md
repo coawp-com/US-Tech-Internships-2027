@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,510 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,511 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Francisco, Mountain View, Chicago and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 416 | 71 |
+| [Software Engineering](#software-engineering) | 417 | 72 |
 | [Data & Analytics](#data--analytics) | 302 | 46 |
 | [AI & Machine Learning](#ai--machine-learning) | 286 | 46 |
 | [IT & Infrastructure](#it--infrastructure) | 87 | 11 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 182 of 416</sub>
+<sub>The newest 182 of 417</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -85,6 +85,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Savannah River National Laboratory** | ASPIRE Software Developer Undergraduate, Intern | Aiken, SC | — | Dec 15 | [Apply ↗](https://coawp.com/go/bb2b9d4a-e192-404c-b212-d7fcef4edc63?from=github-us-tech) |
 | **General Dynamics Mission Systems** | Software Engineer, Intern | Dedham, MA | — | Dec 15 | [Apply ↗](https://coawp.com/go/0a17d73f-203d-4d91-a5df-ebe9f3a73115?from=github-us-tech) |
 | **Cisco** | Firmware Engineer, Co-op | Maynard, MA | — | Dec 14 | [Apply ↗](https://coawp.com/go/a1a4532d-1495-4949-a0a3-13d1c9db579a?from=github-us-tech) |
+| **Daimler Truck** | Supply Chain AI & Digital Transformation, Intern | Portland, OR<br><sub>Hybrid</sub> | 6 months | Dec 14 | [Apply ↗](https://coawp.com/go/1e6a5dfb-90a3-47ef-92c5-f91cb56840c0?from=github-us-tech) |
 | **Infleqtion** | Software Engineering, Intern | Madison, WI | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/c6ee31aa-2066-4486-abc8-03bd111c5b49?from=github-us-tech) |
 | ↳ | Software Engineering, Intern | Boulder, CO | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/e625b750-6d11-48e3-b270-477803b446b3?from=github-us-tech) |
 | ↳ | Test Automation Engineering, Intern | Louisville, CO | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/6e745b64-b8c9-4777-8dfe-53d8f65dad2e?from=github-us-tech) |
@@ -210,7 +211,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Pacific Defense** | Software Engineering, Intern | Mukilteo, WA | — | Dec 2 | [Apply ↗](https://coawp.com/go/9f91876e-f2c8-4e0c-859c-894c7b46c64f?from=github-us-tech) |
 | **Podium** | Software Engineering, Intern | Lehi, UT | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/c10290f2-e136-41da-a6cf-223d9897aae4?from=github-us-tech) |
 | **Rivian and Volkswagen Group Technologies** | Software Engineering – Applications, Intern | Irvine, CA<br>Palo Alto, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d81a25cc-3136-4b7c-b2c4-814b0132179f?from=github-us-tech) |
-| **Minitab** | DevOps Software Engineering, Intern | State College, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/8f2f02cf-3a50-4487-ad07-4038adcdcd1b?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1114,7 +1114,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 482 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 483 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
