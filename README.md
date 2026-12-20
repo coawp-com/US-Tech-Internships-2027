@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,514 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,513 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Francisco, Mountain View, Chicago and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,13 +13,13 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 418 | 73 |
-| [Data & Analytics](#data--analytics) | 304 | 48 |
-| [AI & Machine Learning](#ai--machine-learning) | 286 | 46 |
+| [Software Engineering](#software-engineering) | 418 | 69 |
+| [Data & Analytics](#data--analytics) | 304 | 44 |
+| [AI & Machine Learning](#ai--machine-learning) | 285 | 42 |
 | [IT & Infrastructure](#it--infrastructure) | 87 | 11 |
-| [Cybersecurity](#cybersecurity) | 78 | 11 |
-| [Product & Project Management](#product--project-management) | 206 | 22 |
-| [Design](#design) | 135 | 19 |
+| [Cybersecurity](#cybersecurity) | 78 | 10 |
+| [Product & Project Management](#product--project-management) | 206 | 19 |
+| [Design](#design) | 135 | 18 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -407,7 +407,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 182 of 286</sub>
+<sub>The newest 182 of 285</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1114,7 +1114,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 486 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 485 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
