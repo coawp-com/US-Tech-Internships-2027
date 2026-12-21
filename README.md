@@ -4,7 +4,7 @@
 
 **1,573 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, San Francisco, Mountain View, Chicago and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: New York City, San Francisco, Chicago, Mountain View and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 424 | 57 |
 | [Data & Analytics](#data--analytics) | 330 | 43 |
-| [AI & Machine Learning](#ai--machine-learning) | 292 | 36 |
+| [AI & Machine Learning](#ai--machine-learning) | 292 | 37 |
 | [IT & Infrastructure](#it--infrastructure) | 97 | 7 |
 | [Cybersecurity](#cybersecurity) | 82 | 9 |
 | [Product & Project Management](#product--project-management) | 209 | 15 |
@@ -298,6 +298,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **General Dynamics Mission Systems** | Data Engineering and Analytics, Intern | Scottsdale, AZ | — | Dec 10 | [Apply ↗](https://coawp.com/go/6bcc941f-e9b7-4940-8baf-e35fac72112e?from=github-us-tech) |
 | ↳ | Ontology and Semantic Engineering, Intern | Pittsfield, MA<br>Scottsdale, AZ<br><sub>+1 more</sub> | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/ade6fce8-c1e7-40a7-baa0-7144c6902eba?from=github-us-tech) |
 | ↳ | Ontology Data Analysis and Validation, Intern | Pittsfield, MA<br>Scottsdale, AZ<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/63a0972a-fc26-46d2-8fde-64279a69e82b?from=github-us-tech) |
+| **International Rescue Committee (IRC)** | Asylum Program Data and Operations, Intern | New York City, NY<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/fa4295c3-40d5-4151-8b33-0a4840fa8719?from=github-us-tech) |
 | **John Deere** | Part-Time Data Science and Engineering, Student | Urbandale, IA | — | Dec 9 | [Apply ↗](https://coawp.com/go/a805b711-af28-42f0-b018-a3eb8d428256?from=github-us-tech) |
 | **Menasha Corporation** | Data Analyst, Intern | Neenah, WI | — | Dec 9 | [Apply ↗](https://coawp.com/go/f1e3c220-8c2b-40ab-be09-6ec0de3bd123?from=github-us-tech) |
 | ↳ | Data Analytics, Intern | Neenah, WI<br><sub>Hybrid</sub> | 7 months | Dec 9 | [Apply ↗](https://coawp.com/go/d2a79a64-b492-4fdc-a16e-d781ae28620b?from=github-us-tech) |
@@ -393,7 +394,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **State of Wisconsin Investment Board** | Data Scientist, Intern | Madison, WI | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/794e7a94-8b61-48c6-a9eb-a886b623316c?from=github-us-tech) |
 | **PatientPoint** | Data Governance Engineer, Intern | Cincinnati, OH | — | Nov 30 | [Apply ↗](https://coawp.com/go/48fcf378-dfa8-4a97-8558-9690f21df204?from=github-us-tech) |
 | **SPLC** | Development – Systems & Data Integrity, Intern | Montgomery, AL | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/0817bcfc-ca35-47d6-93a2-8b4ca4a8734d?from=github-us-tech) |
-| **Investment Company Institute** | Industry & Financial Analysis Research, Intern | Washington, DC | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/d1cc1245-f206-4238-983c-10227a96a710?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -412,6 +412,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Data Scientist, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/e85b6650-52a9-4211-8b12-9b961bcd59db?from=github-us-tech) |
 | ↳ | FP&A Data Scientist, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/a684f785-f1e5-4e95-90d5-2dbc916fb83c?from=github-us-tech) |
 | **EPRI** | Data Science, Machine Learning – NDE Research, Student | Charlotte, NC<br><sub>Hybrid</sub> | — | Dec 17 | [Apply ↗](https://coawp.com/go/90bba359-4439-4320-8a13-058b0c7b4961?from=github-us-tech) |
+| **Invenergy** | Applied AI – Enterprise Analytics & AI, Intern | Chicago, IL | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/46898bdf-ee2e-4278-b32a-e592cf80489a?from=github-us-tech) |
 | **Planet** | Edge AI, Intern | San Francisco, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/d10ab412-5a0d-4f28-b407-38c67b747431?from=github-us-tech) |
 | **Nokia** | Bell Labs Applied AI/​ML Research Solutions, Intern | United States | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/e2ae1e81-a813-4605-af60-812614bb64a8?from=github-us-tech) |
 | **PhysicsX** | Research Scientist, Intern | New York City, NY | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/1b8150bc-4da4-44a1-8a74-35a70c271ebc?from=github-us-tech) |
@@ -580,7 +581,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Anduril** | Machine Learning Engineer, Intern | Santa Ana, CA | Summer 2027 | Nov 17 | [Apply ↗](https://coawp.com/go/14b179a3-2f73-4028-b820-9edd9ff44071?from=github-us-tech) |
 | **Warp Sciences** | Member of Technical Staff – Robotics Learning, Intern | South San Francisco, CA | — | Nov 17 | [Apply ↗](https://coawp.com/go/6b825f14-970d-4a33-9d6d-e262aa8e705d?from=github-us-tech) |
 | **Toyota Research Institute** | Robotics – Agentic Robotics, Intern | Cambridge, MA<br><sub>Hybrid</sub> | — | Nov 17 | [Apply ↗](https://coawp.com/go/f8481fa6-99a6-43ff-a42d-573b4b708881?from=github-us-tech) |
-| **Nabors** | Training, Learning & Development, Intern | Houston, TX | — | Nov 17 | [Apply ↗](https://coawp.com/go/04fbb7cd-7f0d-4d83-86f0-f2fbc7802249?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
