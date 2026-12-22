@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-**1,592 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,595 open internships, co-ops and student jobs** in software engineering, data science, machine learning and AI, IT and security, and product and design across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Francisco, Chicago, Mountain View and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,9 +13,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 418 | 41 |
-| [Data & Analytics](#data--analytics) | 335 | 36 |
-| [AI & Machine Learning](#ai--machine-learning) | 298 | 28 |
+| [Software Engineering](#software-engineering) | 419 | 41 |
+| [Data & Analytics](#data--analytics) | 336 | 36 |
+| [AI & Machine Learning](#ai--machine-learning) | 299 | 28 |
 | [IT & Infrastructure](#it--infrastructure) | 100 | 5 |
 | [Cybersecurity](#cybersecurity) | 84 | 7 |
 | [Product & Project Management](#product--project-management) | 215 | 17 |
@@ -25,7 +25,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 175 of 418</sub>
+<sub>The newest 175 of 419</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -209,7 +209,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 175 of 335</sub>
+<sub>The newest 175 of 336</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -393,7 +393,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 175 of 298</sub>
+<sub>The newest 175 of 299</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -553,6 +553,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Honeywell** | Software Product Design & AI Development, Intern | Raleigh, NC | — | Nov 23 | [Apply ↗](https://coawp.com/go/af4bb340-cbb1-44a4-a4a6-7da421e15678?from=github-us-tech) |
 | **CornerStone Partners** | AI and Automation, Intern | Charlottesville, VA | Summer 2027<br><sub>2 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/ad413819-a8d3-456a-ab84-a8f71931e861?from=github-us-tech) |
 | **JPMorgan Chase** | Applied AI – HR Summer Associate | New York City, NY | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/2a77eef9-46ba-4bb7-8c19-bc151dff5d91?from=github-us-tech) |
+| **The Toro Company** | Data Science, Intern | Bloomington, MN | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/8626035a-b0cf-4ab4-9dd8-40c6c648a4f5?from=github-us-tech) |
 | **Metamorphic** | Research and Engineering PhD, Intern | Palo Alto, CA | Summer 2027 | Nov 21 | [Apply ↗](https://coawp.com/go/5d13c3c8-a2fd-4f5d-bb34-f8c93d18c938?from=github-us-tech) |
 | **Lucid Motors** | ADAS Platform Tools, Intern | Newark, CA | Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/b72ddfdb-e793-471d-8f7a-74d4731f4147?from=github-us-tech) |
 | **The Allen Institute for AI** | Research – Climate Modeling, Intern | Seattle, WA | Spring, Summer 2027 | Nov 20 | [Apply ↗](https://coawp.com/go/7cd1a8b8-2566-4aa3-9559-dc3154d6a9ce?from=github-us-tech) |
@@ -571,7 +572,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Microsoft** | Research – AI Safety, Alignment, and Post-Training, Intern | Redmond, WA<br>Mountain View, CA | — | Nov 19 | [Apply ↗](https://coawp.com/go/87527fdd-5ae4-44e9-98f7-70c61ded3895?from=github-us-tech) |
 | **MakerMaker** | Research, Intern | San Francisco, CA | — | Nov 18 | [Apply ↗](https://coawp.com/go/81931893-d6a7-4e61-99ad-0a091b193e4c?from=github-us-tech) |
 | **Toyota Research Institute** | Robotics – Generalist Robot Learning, Intern | Los Altos, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/3c639900-487b-4713-9463-b2ac1c5752c0?from=github-us-tech) |
-| **Crusoe** | AI Applied Research PhD, Intern | San Francisco, CA<br>Sunnyvale, CA | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/3f477f75-1e60-48cc-a536-9d8c5a64e1cd?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1112,7 +1112,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 566 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 569 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
