@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,236 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,231 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,11 +25,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 653 | 44 |
-| [Data & Analytics](#data--analytics) | 468 | 37 |
+| [Software Engineering](#software-engineering) | 652 | 44 |
+| [Data & Analytics](#data--analytics) | 466 | 37 |
 | [AI & Machine Learning](#ai--machine-learning) | 378 | 33 |
-| [IT & Infrastructure](#it--infrastructure) | 147 | 7 |
-| [Cybersecurity](#cybersecurity) | 119 | 3 |
+| [IT & Infrastructure](#it--infrastructure) | 146 | 7 |
+| [Cybersecurity](#cybersecurity) | 118 | 3 |
 | [Product & Project Management](#product--project-management) | 282 | 16 |
 | [Design](#design) | 189 | 12 |
 
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 151 of 653</sub>
+<sub>The newest 151 of 652</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -193,7 +193,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 149 of 468</sub>
+<sub>The newest 149 of 466</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -505,7 +505,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## IT & Infrastructure
 
-<sub>147 open roles</sub>
+<sub>146 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -542,7 +542,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Woocheen** | IT, Intern | Juneau, AK | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7bbe034b-18d7-4778-b942-763a4804ff09?from=github-us-tech) |
 | **United Wholesale Mortgage** | Enterprise Technology Program, Intern | Pontiac, MI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7baebf7f-8727-4999-9a38-516f58379ec2?from=github-us-tech) |
 | **Grand Canyon Education** | IT Support Staff – Technology Services, Student | Phoenix, AZ | — | Dec 7 | [Apply ↗](https://coawp.com/go/e4604573-2771-4602-9f78-7d2aca44347b?from=github-us-tech) |
-| **Monolithic Power Systems** | IT Helpdesk, Intern | San Jose, CA | — | Dec 7 | [Apply ↗](https://coawp.com/go/dcd05b81-2a73-4eeb-9aab-a4abe415a14d?from=github-us-tech) |
 | **Heartland Business Systems** | Managed Services Engineering Associate, Intern | Sedalia, MO | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/b99db361-3f2a-4756-8113-5f1afbd9fdc5?from=github-us-tech) |
 | **Illinois Housing Development Authority** | Service Desk, Intern | Chicago, IL | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/e5eba6a0-cf3d-4ebe-8999-191b256fc16f?from=github-us-tech) |
 | **Navy Federal** | Desktop Request Management, Intern | Winchester, VA | — | Dec 7 | [Apply ↗](https://coawp.com/go/cca2b817-eace-4958-86ae-c0ba4d5432b7?from=github-us-tech) |
@@ -660,7 +659,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>119 open roles</sub>
+<sub>118 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -768,7 +767,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Navy Federal** | Summer Associate – Product Security Engineer | Vienna, VA | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/63b84f31-80a1-4dd0-a8d5-171d5b60f99c?from=github-us-tech) |
 | **Inmar Intelligence** | Information Security, Intern | Winston-Salem, NC | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/e9829da2-48a8-424b-8563-6397c09b8814?from=github-us-tech) |
 | **Danaher (Cytiva, Precision NanoSystems)** | IT Security, Intern | Coralville, IA | — | Sep 9 | [Apply ↗](https://coawp.com/go/4cb6b553-edba-4aa7-bac9-ad37637e6a4a?from=github-us-tech) |
-| **Barnes & Thornburg** | Information Security, Intern | Indianapolis, IN | Fall 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/271d9a53-2d6a-4f49-be8a-07be3b59044d?from=github-us-tech) |
 | **Space Dynamics Laboratory** | Information Security, Intern | North Logan, UT | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/42f5b075-ffd4-42ad-8a5a-a61ab0ff63c8?from=github-us-tech) |
 | **Navy Federal** | Summer Associate – Identity & Access Management | Vienna, VA<br>Pensacola, FL<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Sep 9 | [Apply ↗](https://coawp.com/go/4adbcb6b-f3c0-49da-abf3-895b020d5d96?from=github-us-tech) |
 | ↳ | Summer Associate – Information Security Analyst, Intern | Vienna, VA<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/74209dd3-abed-457d-9898-3664b89da2fb?from=github-us-tech) |
@@ -1096,7 +1094,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,212 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,209 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
