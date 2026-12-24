@@ -2,13 +2,13 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,224 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 23, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,224 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 150 added in the past 7 days</sub>
+<sub>The newest 5 of 109 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,13 +25,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 650 | 43 |
-| [Data & Analytics](#data--analytics) | 465 | 37 |
-| [AI & Machine Learning](#ai--machine-learning) | 376 | 33 |
-| [IT & Infrastructure](#it--infrastructure) | 145 | 6 |
-| [Cybersecurity](#cybersecurity) | 119 | 3 |
-| [Product & Project Management](#product--project-management) | 280 | 16 |
-| [Design](#design) | 189 | 12 |
+| [Software Engineering](#software-engineering) | 650 | 31 |
+| [Data & Analytics](#data--analytics) | 465 | 26 |
+| [AI & Machine Learning](#ai--machine-learning) | 376 | 23 |
+| [IT & Infrastructure](#it--infrastructure) | 145 | 4 |
+| [Cybersecurity](#cybersecurity) | 119 | 2 |
+| [Product & Project Management](#product--project-management) | 280 | 12 |
+| [Design](#design) | 189 | 11 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
