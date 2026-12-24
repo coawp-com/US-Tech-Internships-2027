@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,219 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,218 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 648 | 31 |
-| [Data & Analytics](#data--analytics) | 462 | 26 |
+| [Data & Analytics](#data--analytics) | 461 | 26 |
 | [AI & Machine Learning](#ai--machine-learning) | 376 | 23 |
 | [IT & Infrastructure](#it--infrastructure) | 144 | 5 |
 | [Cybersecurity](#cybersecurity) | 119 | 2 |
@@ -193,7 +193,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 149 of 462</sub>
+<sub>The newest 149 of 461</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -313,7 +313,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **State of North Carolina** | Data Analysis & Program Evaluation, Intern | North Carolina<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/2ec75912-fb40-4e3f-b4b4-156005556a9b?from=github-us-tech) |
 | ↳ | Economic Research, Intern | North Carolina | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/0a53eb24-d049-427b-a36d-9b04d9b58424?from=github-us-tech) |
 | ↳ | Risk and Resilience Assessment, Intern | North Carolina<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/804eae2e-8041-4f52-b497-81b62ebb3e01?from=github-us-tech) |
-| **Westinghouse Electric** | Reporting & Analytics, Intern | Cranberry Township, PA | — | Dec 8 | [Apply ↗](https://coawp.com/go/0f551d74-130a-48fe-b3d8-7099c51bf4a9?from=github-us-tech) |
 | **Viking Forest Products** | Business Analytics, Intern | Eden Prairie, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/9ec30da0-610a-4083-99b5-173c3bb4e1ca?from=github-us-tech) |
 | **Shamrock Foods** | Business Analytics – Commercial Sales, Intern | Phoenix, AZ | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6fa7d31a-9a80-4cd7-be54-e1c8543a424e?from=github-us-tech) |
 | **Interactive Brokers** | Marketing Data Analytics and Automation, Intern | Greenwich, CT | — | Dec 8 | [Apply ↗](https://coawp.com/go/c6048745-b998-4843-9ad7-c54b5456abd6?from=github-us-tech) |
@@ -344,6 +343,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Takeda** | Process Data Engineer, Intern | Lexington, MA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/968eb15b-5d2c-4bba-991c-3fb03197a62b?from=github-us-tech) |
 | **ABB** | Finance Systems, Intern | Fort Smith, AR | Summer 2027 | Dec 5 | [Apply ↗](https://coawp.com/go/88970aed-2925-4af1-b522-86993be35654?from=github-us-tech) |
 | **Amgen** | Undergrad – AI-Enabled Staff Allocation, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Dec 5 | [Apply ↗](https://coawp.com/go/50b87eea-9703-46aa-8f3c-4f518db777d0?from=github-us-tech) |
+| **TerraPower** | Operations Technical Data, Intern | Everett, WA | — | Dec 4 | [Apply ↗](https://coawp.com/go/da09c8f7-8d20-413e-aa08-22fcc9a29820?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1093,7 +1093,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,198 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,197 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
