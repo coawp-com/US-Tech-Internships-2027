@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,228 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,227 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Data & Analytics](#data--analytics) | 464 | 17 |
 | [AI & Machine Learning](#ai--machine-learning) | 379 | 14 |
 | [IT & Infrastructure](#it--infrastructure) | 145 | 5 |
-| [Cybersecurity](#cybersecurity) | 119 | 0 |
+| [Cybersecurity](#cybersecurity) | 118 | 0 |
 | [Product & Project Management](#product--project-management) | 283 | 10 |
 | [Design](#design) | 189 | 5 |
 
@@ -658,7 +658,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>119 open roles</sub>
+<sub>118 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -688,7 +688,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **GM Financial** | IAM QA, Intern | Arlington, TX<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/633cfd7c-19bf-47e6-a7dd-8a0e4ba412d6?from=github-us-tech) |
 | **EPRI** | Operational Technology (OT) Cyber Security, Intern | Charlotte, NC | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/72d9e848-7e69-43b7-a9f7-bd8871d5db0a?from=github-us-tech) |
 | **The Clearing House** | Identity and Access Management, Intern | New York City, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/cf75afb6-cfb8-4bdd-9d35-6864a9e0f667?from=github-us-tech) |
-| **Volvo Group (Nova Bus, Prevost)** | Cybersecurity Analyst, Intern | Greensboro, NC | Spring 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/9f672411-6467-414a-9660-3fe5b37435c0?from=github-us-tech) |
 | **Zotec Partners** | Information Security, Intern | Carmel, IN | — | Dec 8 | [Apply ↗](https://coawp.com/go/cec95e6e-48eb-4685-8a84-be22d100aa17?from=github-us-tech) |
 | **LinkedIn** | Security Engineering – Detection & Response, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/50147bd2-8f85-4880-9194-1a6feb64ddfb?from=github-us-tech) |
 | **Medpace** | Information Security, Intern | Cincinnati, OH | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/fce1ec4f-27b3-4ff0-8dbe-e66336d2c458?from=github-us-tech) |
