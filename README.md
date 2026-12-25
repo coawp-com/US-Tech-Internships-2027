@@ -2,13 +2,13 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,227 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,227 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 112 added in the past 7 days</sub>
+<sub>The newest 5 of 61 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,13 +25,13 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 649 | 30 |
-| [Data & Analytics](#data--analytics) | 464 | 26 |
-| [AI & Machine Learning](#ai--machine-learning) | 378 | 23 |
+| [Software Engineering](#software-engineering) | 649 | 13 |
+| [Data & Analytics](#data--analytics) | 464 | 17 |
+| [AI & Machine Learning](#ai--machine-learning) | 378 | 14 |
 | [IT & Infrastructure](#it--infrastructure) | 145 | 5 |
-| [Cybersecurity](#cybersecurity) | 119 | 2 |
-| [Product & Project Management](#product--project-management) | 283 | 15 |
-| [Design](#design) | 189 | 11 |
+| [Cybersecurity](#cybersecurity) | 119 | 0 |
+| [Product & Project Management](#product--project-management) | 283 | 7 |
+| [Design](#design) | 189 | 5 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
