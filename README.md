@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,229 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,228 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 24, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [IT & Infrastructure](#it--infrastructure) | 145 | 5 |
 | [Cybersecurity](#cybersecurity) | 119 | 2 |
 | [Product & Project Management](#product--project-management) | 283 | 15 |
-| [Design](#design) | 190 | 11 |
+| [Design](#design) | 189 | 11 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -940,7 +940,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>The newest 159 of 190</sub>
+<sub>The newest 159 of 189</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -986,7 +986,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **NYC Alliance Company** | Graphic Design, Intern | New York City, NY | — | Dec 8 | [Apply ↗](https://coawp.com/go/0641a436-8531-4b89-ae90-27d1f0ab6859?from=github-us-tech) |
 | **Plexus** | User Centered Design, Intern | Neenah, WI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6db5ffca-c04e-47c0-82b5-666724e5f126?from=github-us-tech) |
 | **Zoox** | UX Researcher – Rider Experience, Intern | Foster City, CA<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/163ff7cb-b959-44de-96e8-6a7097ad0a90?from=github-us-tech) |
-| **Mouser** | User Experience Designer, Intern | Mansfield, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/210252b1-e0b7-40a1-bc82-23a62f818397?from=github-us-tech) |
 | **Samsung Research America** | Computational Designer – 3D Specialist, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/ee8d59b1-22c9-4649-8680-9d49c276420a?from=github-us-tech) |
 | ↳ | Computational Designer, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/4e4e7b52-c025-4083-9e84-2af351d23ce3?from=github-us-tech) |
 | **BRPH** | Interior Design, Intern | [Atlanta, GA](https://coawp.com/go/4d660da5-f821-4c16-8921-18c107e681dd?from=github-us-tech)<br>[Orlando, FL](https://coawp.com/go/6d1c57a5-4ac4-4432-9aef-57b91dd30dbf?from=github-us-tech) | — | Dec 8 | [Apply ↗](https://coawp.com/go/4d660da5-f821-4c16-8921-18c107e681dd?from=github-us-tech) |
@@ -1091,10 +1090,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Lands' End** | Technical Design, Co-op | Dodgeville, WI | Spring 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/93b3185c-6b37-4fa7-933b-841d06c0d522?from=github-us-tech) |
 | **Obsidian Entertainment** | Concept Artist, Intern | Irvine, CA | Summer 2027 | Oct 30 | [Apply ↗](https://coawp.com/go/ebc4404c-27e8-48da-a6b3-3db880a23633?from=github-us-tech) |
 | **SharkNinja** | HW UX/​UI Design, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Oct 30 | [Apply ↗](https://coawp.com/go/68d97c3b-f501-4362-86ef-ba36b2be47a1?from=github-us-tech) |
+| ↳ | Product Design Engineering – Advanced Development, Co-op | Needham, MA | Spring 2027<br><sub>6 months</sub> | Oct 28 | [Apply ↗](https://coawp.com/go/6e8f395a-0eb3-42a7-85d6-adc1c465c9f9?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,207 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,206 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
