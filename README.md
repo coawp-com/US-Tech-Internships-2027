@@ -2,13 +2,13 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,448 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,449 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 122 added in the past 7 days</sub>
+<sub>The newest 5 of 123 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 707 | 21 |
+| [Software Engineering](#software-engineering) | 708 | 22 |
 | [Data & Analytics](#data--analytics) | 513 | 32 |
 | [AI & Machine Learning](#ai--machine-learning) | 411 | 20 |
 | [IT & Infrastructure](#it--infrastructure) | 172 | 17 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 707</sub>
+<sub>The newest 149 of 708</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -45,6 +45,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Overview Energy** | Embedded Systems, Intern | Ashburn, VA | Summer 2027<br><sub>3 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/9e93a068-3f32-46fb-8e19-7144d7162fd2?from=github-us-tech) |
 | **North Atlantic Industries** | Test Automation Engineer, Intern | Bohemia, NY | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4a67baee-7ae6-421a-9f8f-5c5af27e4e15?from=github-us-tech) |
 | **SPS Commerce** | Software Engineer, Intern | Minneapolis, MN<br><sub>Hybrid</sub> | 3 months | Dec 22 | [Apply ↗](https://coawp.com/go/67d40331-5572-488a-9863-7c4b15a5e68a?from=github-us-tech) |
+| **VIAVI Solutions** | Software Engineering, Co-op | Bothell, WA | — | Dec 22 | [Apply ↗](https://coawp.com/go/0b34f99b-d72e-4bd8-b891-f9d6dd3a1d23?from=github-us-tech) |
 | **Savannah River National Laboratory** | Global Security Software Engineer, Intern | Aiken, SC | — | Dec 22 | [Apply ↗](https://coawp.com/go/209c4896-73a5-432c-9d51-c1aaf4e64789?from=github-us-tech) |
 | **Bosch** | Software Engineering – Agentic AI Platform, Intern | Sunnyvale, CA | — | Dec 22 | [Apply ↗](https://coawp.com/go/4667ec33-ca6c-43b9-9580-7571d49b4ae3?from=github-us-tech) |
 | **Hubbell** | Engineering – Software, Intern | St. Louis, MO | Summer 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/df782074-20df-4972-b9fd-22e17059807c?from=github-us-tech) |
@@ -185,7 +186,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **iCapital** | Post-Investments Technology, Intern | New York City, NY | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/68669bc8-1448-427e-aaad-ba5f111f6364?from=github-us-tech) |
 | **Tools for Humanity** | Business Analyst – QA, Intern | New York City, NY | — | Dec 9 | [Apply ↗](https://coawp.com/go/2dbeddc2-01e4-4dc9-b382-66ca28fc613a?from=github-us-tech) |
 | **Emerson** | Cloud Software Engineering, Intern | Austin, TX<br><sub>Hybrid</sub> | — | Dec 9 | [Apply ↗](https://coawp.com/go/f483f601-9468-46c3-a0a2-ab95de8c277e?from=github-us-tech) |
-| **General Dynamics Mission Systems** | Software Engineering, Intern | Dedham, MA | — | Dec 9 | [Apply ↗](https://coawp.com/go/6085e681-98d0-4d62-9550-72169be3e8f8?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1093,7 +1093,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,427 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,428 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
