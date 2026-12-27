@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,401 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,402 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 692 | 16 |
-| [Data & Analytics](#data--analytics) | 506 | 26 |
+| [Data & Analytics](#data--analytics) | 507 | 26 |
 | [AI & Machine Learning](#ai--machine-learning) | 415 | 19 |
 | [IT & Infrastructure](#it--infrastructure) | 174 | 12 |
 | [Cybersecurity](#cybersecurity) | 124 | 2 |
@@ -193,7 +193,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 149 of 506</sub>
+<sub>The newest 149 of 507</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1101,7 +1101,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,382 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,383 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
