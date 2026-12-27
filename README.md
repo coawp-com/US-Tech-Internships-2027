@@ -2,21 +2,21 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,441 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,442 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 123 added in the past 7 days</sub>
+<sub>The newest 5 of 124 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CLEAR** | Conversational AI & Member Experience, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/71aa6276-e584-4528-a04e-94cb5f4328f9?from=github-us-tech) |
 | **Tools for Humanity** | Data Science Graduate, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/6ecf3d3c-5eb9-4d8f-8e13-f1352849d44a?from=github-us-tech) |
 | ↳ | Desktop Support, Intern | New York City, NY | 3 months | Dec 25 | [Apply ↗](https://coawp.com/go/0960fe34-5f31-445d-92c9-e8eed33b289e?from=github-us-tech) |
 | ↳ | Project Management Graduate, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/7c6631c0-938d-4a8d-9d08-2bef1a83b4f3?from=github-us-tech) |
 | ↳ | Public Facing Apps Graduate, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/4594145a-f53c-48bc-b992-d0c553fadf1c?from=github-us-tech) |
-| ↳ | Digital Forensics Aide, Student | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/bc5dfe26-5e41-41c0-a817-ac625cc8a869?from=github-us-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 708 | 22 |
 | [Data & Analytics](#data--analytics) | 509 | 32 |
-| [AI & Machine Learning](#ai--machine-learning) | 411 | 20 |
+| [AI & Machine Learning](#ai--machine-learning) | 412 | 21 |
 | [IT & Infrastructure](#it--infrastructure) | 169 | 17 |
 | [Cybersecurity](#cybersecurity) | 127 | 3 |
 | [Product & Project Management](#product--project-management) | 313 | 19 |
@@ -345,10 +345,11 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 147 of 411</sub>
+<sub>The newest 147 of 412</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CLEAR** | Conversational AI & Member Experience, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/71aa6276-e584-4528-a04e-94cb5f4328f9?from=github-us-tech) |
 | **Intuitive Surgical** | AI Research, Intern | Sunnyvale, CA | — | Dec 23 | [Apply ↗](https://coawp.com/go/d6c776c4-daed-4c76-8352-d9aa29031aa4?from=github-us-tech) |
 | **Silna Health** | AI Deployment Analyst, Intern | New York City, NY | — | Dec 23 | [Apply ↗](https://coawp.com/go/801c11e9-dc18-4c58-846b-9b618746a450?from=github-us-tech) |
 | **Samsung Research America** | Agentic Browser Research Engineer, Intern | Mountain View, CA | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/0dc5c007-e743-467b-af65-efd1991e9dab?from=github-us-tech) |
@@ -493,7 +494,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **AbbVie** | Biologics Analytical R&D – Data Science (AI/​ML), Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d9cc37b5-4a51-4a03-9ab5-97c18cbd644f?from=github-us-tech) |
 | **Wayve** | FORGE, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | 4, 5 or 6 months | Dec 2 | [Apply ↗](https://coawp.com/go/cf45e2b8-a67d-4925-90f6-7be4ee34366a?from=github-us-tech) |
 | **Analysis Group** | Senior Data Science, Intern | Boston, MA | — | Dec 2 | [Apply ↗](https://coawp.com/go/06128dbd-9c9f-4eee-84a6-85eea0ca62c8?from=github-us-tech) |
-| **Snorkel AI** | Research – RL, Intern | San Francisco, CA<br><sub>Hybrid</sub> | — | Dec 1 | [Apply ↗](https://coawp.com/go/2e9dd157-0678-4b62-8039-d094e8e5c31c?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1093,7 +1093,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,420 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,421 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
