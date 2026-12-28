@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,415 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,416 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -31,7 +31,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [IT & Infrastructure](#it--infrastructure) | 176 | 7 |
 | [Cybersecurity](#cybersecurity) | 125 | 2 |
 | [Product & Project Management](#product--project-management) | 305 | 13 |
-| [Design](#design) | 189 | 6 |
+| [Design](#design) | 190 | 6 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
@@ -948,7 +948,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Design
 
-<sub>The newest 148 of 189</sub>
+<sub>The newest 148 of 190</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -962,6 +962,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **BGE** | Planning & Landscape Architecture, Intern | Houston, TX | — | Dec 21 | [Apply ↗](https://coawp.com/go/f9c7072c-91ad-462e-90d8-ba7f49579f7e?from=github-us-tech) |
 | **Oscar Health** | Product Design, Intern | New York City, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/8255edef-281f-448e-a4dc-b34eac843cc1?from=github-us-tech) |
 | **Realityworks** | Industrial Design, Intern | Eau Claire, WI | Spring 2027 | Dec 21 | [Apply ↗](https://coawp.com/go/5c0f4d58-cae9-4d17-9427-26bc05db11a6?from=github-us-tech) |
+| **Ace Hardware** | Consumer Marketing – Graphic Designer, Intern | Oak Brook, IL | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/d166a99e-c1a9-4cb0-9dd4-fce64507e664?from=github-us-tech) |
 | **IJM** | Creative Design, Intern | United States<br>Virginia | Summer 2027<br><sub>2 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/cf5cd908-b163-4ad9-b6f0-b7aadfc43156?from=github-us-tech) |
 | ↳ | Program Innovation & Design, Intern | Virginia | Summer 2027<br><sub>2 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/b1c791e4-24b3-417b-8c60-58f5a33568a5?from=github-us-tech) |
 | **Bosch** | Video Production, Intern | Atlanta, GA | Summer 2027<br><sub>2 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/33f11710-ebab-4c5e-9d61-b955ae3cda79?from=github-us-tech) |
@@ -1098,11 +1099,10 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **MarshBerry** | Graphic Design, Intern | Ohio | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/c4ab721f-bb3d-4bdd-895e-35aeff8f2a4e?from=github-us-tech) |
 | **Matte Projects** | Experiential Design, Intern | New York City, NY | Winter, Spring 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/98d90061-b49f-45ca-bc56-2cc986398536?from=github-us-tech) |
 | **McKinley Architecture and Engineering** | Interior Design, Intern | Pittsburgh, PA | — | Nov 2 | [Apply ↗](https://coawp.com/go/b774514d-d51a-417c-979b-efe4aae20860?from=github-us-tech) |
-| **CapTech Consulting** | Consulting – UX/​Product Design, Intern | Richmond, VA | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/b6463c42-00d6-40f6-97a1-369b51e5050e?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,395 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,396 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
