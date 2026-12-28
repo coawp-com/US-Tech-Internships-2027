@@ -27,10 +27,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 692 | 16 |
 | [Data & Analytics](#data--analytics) | 507 | 26 |
-| [AI & Machine Learning](#ai--machine-learning) | 415 | 19 |
+| [AI & Machine Learning](#ai--machine-learning) | 414 | 19 |
 | [IT & Infrastructure](#it--infrastructure) | 174 | 12 |
 | [Cybersecurity](#cybersecurity) | 124 | 2 |
-| [Product & Project Management](#product--project-management) | 301 | 20 |
+| [Product & Project Management](#product--project-management) | 302 | 20 |
 | [Design](#design) | 189 | 10 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -349,7 +349,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 149 of 415</sub>
+<sub>The newest 149 of 414</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -791,7 +791,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>The newest 150 of 301</sub>
+<sub>The newest 150 of 302</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
