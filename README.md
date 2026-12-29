@@ -12,11 +12,11 @@ Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. T
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Philadelphia** | H.O.M.E Optimization, Intern | Philadelphia, PA | Spring 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/e7428c9c-fe6c-4f7a-bffb-c9dab989dfad?from=github-us-tech) |
 | **Woven** | Software Engineer – Embedded, Intern | Ann Arbor, MI<br>Palo Alto, CA<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/715f93af-cd7a-4442-8801-49f8a7f637e1?from=github-us-tech) |
 | ↳ | Software Engineer – Tooling, Intern | Ann Arbor, MI<br><sub>Hybrid</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/06ba69ce-2551-4a4d-a683-34c8b0c2c0bd?from=github-us-tech) |
 | **Tools for Humanity** | Digital Forensics Aide, Student | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/4da09e6e-5e76-4b96-bc4a-5a5ed4a69641?from=github-us-tech) |
 | **Cologix** | Data Center AI and Software Development, Intern | Columbus, OH<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/e36a28bd-422e-4cfa-b7c5-0ac3381186c7?from=github-us-tech) |
-| **Institute of Foundation Models** | AI Research – Product, Intern | Sunnyvale, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/a1513a1c-4a74-4efe-9684-a82eba4b08ba?from=github-us-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -196,6 +196,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of Philadelphia** | H.O.M.E Optimization, Intern | Philadelphia, PA | Spring 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/e7428c9c-fe6c-4f7a-bffb-c9dab989dfad?from=github-us-tech) |
 | **Cologix** | Business Intelligence & Data Analytics, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/cbfd9a78-1575-4b9d-9651-b0b7008eee01?from=github-us-tech) |
 | **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst, Intern | Cincinnati, OH | Winter 2027<br><sub>3 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c3ffd88f-43d4-41ba-b1df-438ffd323e5e?from=github-us-tech) |
 | **Blackstone** | Investment Data Science Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/9ae71711-533b-4cfb-bbd0-29d5287284d2?from=github-us-tech) |
@@ -210,7 +211,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Vallourec** | Data Analyst, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/10ab0005-16fa-4d64-a779-4a61e8aaf5ad?from=github-us-tech) |
 | ↳ | Business Development Data & Analytics, Intern | Houston, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/ba552a7b-fd97-46e2-9be8-cd8d4241e04b?from=github-us-tech) |
 | **Penta Group** | Media Intelligence, Intern | Washington, DC<br><sub>Remote</sub> | 3 months | Dec 23 | [Apply ↗](https://coawp.com/go/2a8d7c98-67ae-4e86-8693-e75561127415?from=github-us-tech) |
-| **NHA** | Data Analytics, Intern | Grand Rapids, MI | — | Dec 23 | [Apply ↗](https://coawp.com/go/98e4ae58-14ef-43cb-9fd7-46afc10f9295?from=github-us-tech) |
 | **Engelhart** | NA Power & Gas Research, Intern | Houston, TX | Winter 2027<br><sub>4 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/6b70441c-d77e-4ba4-8dd9-f5c4c21ea443?from=github-us-tech) |
 | **Coherent** | Supply Chain Data Management & APS Readiness, Intern | Santa Clara, CA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/ef8b0e19-9d65-4283-ac01-b0487f57b99a?from=github-us-tech) |
 | **Vallourec** | Supply Chain Planning & Business Intelligence, Intern | Houston, TX | — | Dec 22 | [Apply ↗](https://coawp.com/go/0d9e0811-9fbd-4199-9043-e9eb5ac4656d?from=github-us-tech) |
