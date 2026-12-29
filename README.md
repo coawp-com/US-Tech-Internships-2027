@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,462 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,460 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 707 | 11 |
-| [Data & Analytics](#data--analytics) | 515 | 14 |
+| [Software Engineering](#software-engineering) | 706 | 11 |
+| [Data & Analytics](#data--analytics) | 514 | 14 |
 | [AI & Machine Learning](#ai--machine-learning) | 415 | 6 |
 | [IT & Infrastructure](#it--infrastructure) | 184 | 9 |
 | [Cybersecurity](#cybersecurity) | 129 | 3 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 707</sub>
+<sub>The newest 149 of 706</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -192,7 +192,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 148 of 515</sub>
+<sub>The newest 148 of 514</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -235,7 +235,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Vertex Pharmaceuticals** | Clinical Data Management, Intern | Boston, MA | Summer 2027<br><sub>4 months</sub> | Dec 20 | [Apply ↗](https://coawp.com/go/fc273b1a-d710-4bb0-b238-c3379edbb17d?from=github-us-tech) |
 | **Hubbell** | Sales, Intern | [United States](https://coawp.com/go/029b5390-4bfc-4cc3-9de8-7233d3b62675?from=github-us-tech)<br><sub>[+1 more posting](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&company=hubbell&q=%22Sales%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-tech)</sub> | Summer 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/029b5390-4bfc-4cc3-9de8-7233d3b62675?from=github-us-tech) |
 | **Tools for Humanity** | Census Field, Intern | New York City, NY | — | Dec 19 | [Apply ↗](https://coawp.com/go/803a85df-8ea2-4e8e-9ba3-7ff85e6ba3f2?from=github-us-tech) |
-| ↳ | Airport Fellows, Intern | San Francisco, CA | 12 months | Dec 18 | [Apply ↗](https://coawp.com/go/c64cb135-e8de-4177-a898-e60d663e52ab?from=github-us-tech) |
 | **Apex Clean Energy** | Performance Engineering Summer Associate | Charlottesville, VA | — | Dec 18 | [Apply ↗](https://coawp.com/go/67a890de-a677-4962-a563-6c32847cd009?from=github-us-tech) |
 | **Milwaukee Bucks** | Business Strategy & Analytics, Intern | Milwaukee, WI | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/b7e4ed7f-df70-4285-98fc-3dd72f76e83a?from=github-us-tech) |
 | **AECOM** | Project Support, Intern | Austin, TX | Winter 2027<br><sub>5 months</sub> | Dec 18 | [Apply ↗](https://coawp.com/go/74212d2f-e9ae-4212-a8ee-110c730c41d9?from=github-us-tech) |
@@ -342,6 +341,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **ArchWell Health** | Medical Economics, Intern | Nashville, TN<br><sub>Remote</sub> | — | Dec 7 | [Apply ↗](https://coawp.com/go/c1b82642-36fb-4e15-82ab-ce54c19be07a?from=github-us-tech) |
 | **BMW Group** | IT Software Engineer – Data/​AI, Co-op | Greenville, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/53a0ef29-b12d-45cf-bc7e-cf437cf25ceb?from=github-us-tech) |
 | ↳ | Production Digitalization – Data /​ Computer Science, Intern | Woodruff, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/4a528db2-536f-4df9-b58e-415d5301d86e?from=github-us-tech) |
+| ↳ | Quality & Data Analytics, Co-op | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/fe1afb9c-256c-4645-8cc7-0f6d2bc21158?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1100,7 +1100,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,444 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,442 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
