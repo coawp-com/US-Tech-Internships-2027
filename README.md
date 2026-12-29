@@ -12,11 +12,11 @@ Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. T
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Tools for Humanity** | Digital Forensics Aide, Student | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/4da09e6e-5e76-4b96-bc4a-5a5ed4a69641?from=github-us-tech) |
 | **Cologix** | Data Center AI and Software Development, Intern | Columbus, OH<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/e36a28bd-422e-4cfa-b7c5-0ac3381186c7?from=github-us-tech) |
 | **Institute of Foundation Models** | AI Research – Product, Intern | Sunnyvale, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/a1513a1c-4a74-4efe-9684-a82eba4b08ba?from=github-us-tech) |
 | **Cologix** | IT Helpdesk, Intern | Denver, CO<br><sub>Hybrid</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/3ae44b29-17c6-4106-b33e-fc1d1c402f2e?from=github-us-tech) |
 | ↳ | Business Intelligence & Data Analytics, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/cbfd9a78-1575-4b9d-9651-b0b7008eee01?from=github-us-tech) |
-| ↳ | IT Project Management /​ Analyst, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/b2b38e0e-ac52-41b1-9c89-f3032c9e5d17?from=github-us-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -661,7 +661,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Tools for Humanity** | Digital Forensics Aide, Student | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/bc5dfe26-5e41-41c0-a817-ac625cc8a869?from=github-us-tech) |
+| **Tools for Humanity** | Digital Forensics Aide, Student | New York City, NY | — | Dec 29 | [Apply ↗](https://coawp.com/go/4da09e6e-5e76-4b96-bc4a-5a5ed4a69641?from=github-us-tech) |
 | **Fannie Mae** | Enterprise – Cybersecurity Program, Intern | Reston, VA<br><sub>Hybrid</sub> | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/93448da9-f10f-4054-a819-cc87116304e4?from=github-us-tech) |
 | **Samsung Research America** | Security Research Engineer – Knox, Intern | Mountain View, CA | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/835467c1-0ff8-4c55-a965-9e78a9c8a53a?from=github-us-tech) |
 | **Upbound Group** | Cybersecurity, Intern | Plano, TX | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/069c6339-e599-40df-9c23-9274c28ea777?from=github-us-tech) |
