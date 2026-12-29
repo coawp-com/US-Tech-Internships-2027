@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 726 | 13 |
+| [Software Engineering](#software-engineering) | 725 | 13 |
 | [Data & Analytics](#data--analytics) | 522 | 16 |
-| [AI & Machine Learning](#ai--machine-learning) | 421 | 7 |
+| [AI & Machine Learning](#ai--machine-learning) | 422 | 7 |
 | [IT & Infrastructure](#it--infrastructure) | 181 | 9 |
 | [Cybersecurity](#cybersecurity) | 129 | 3 |
 | [Product & Project Management](#product--project-management) | 329 | 16 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 726</sub>
+<sub>The newest 149 of 725</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -347,7 +347,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 148 of 421</sub>
+<sub>The newest 148 of 422</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
