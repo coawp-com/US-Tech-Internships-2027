@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,506 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,508 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 725 | 13 |
-| [Data & Analytics](#data--analytics) | 521 | 16 |
+| [Software Engineering](#software-engineering) | 726 | 13 |
+| [Data & Analytics](#data--analytics) | 522 | 16 |
 | [AI & Machine Learning](#ai--machine-learning) | 421 | 7 |
 | [IT & Infrastructure](#it--infrastructure) | 181 | 9 |
 | [Cybersecurity](#cybersecurity) | 129 | 3 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 725</sub>
+<sub>The newest 149 of 726</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -192,7 +192,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 149 of 521</sub>
+<sub>The newest 149 of 522</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1100,7 +1100,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,487 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,489 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
