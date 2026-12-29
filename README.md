@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,447 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,451 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 701 | 12 |
-| [Data & Analytics](#data--analytics) | 514 | 16 |
-| [AI & Machine Learning](#ai--machine-learning) | 414 | 10 |
+| [Software Engineering](#software-engineering) | 702 | 12 |
+| [Data & Analytics](#data--analytics) | 516 | 16 |
+| [AI & Machine Learning](#ai--machine-learning) | 415 | 10 |
 | [IT & Infrastructure](#it--infrastructure) | 181 | 10 |
 | [Cybersecurity](#cybersecurity) | 129 | 3 |
 | [Product & Project Management](#product--project-management) | 316 | 17 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 701</sub>
+<sub>The newest 149 of 702</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -192,7 +192,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Data & Analytics
 
-<sub>The newest 148 of 514</sub>
+<sub>The newest 148 of 516</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -347,7 +347,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 148 of 414</sub>
+<sub>The newest 148 of 415</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -406,6 +406,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **HUD** | Research Engineer, Intern | San Francisco, CA<br>United States<br><sub>Hybrid</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/b3dc92b4-e005-46d2-9fb3-884e5150abd1?from=github-us-tech) |
 | **AbbVie** | Bioinformatics – Spatial Transcriptomics, Intern | South San Francisco, CA<br><sub>Hybrid</sub> | — | Dec 15 | [Apply ↗](https://coawp.com/go/d1b6e19c-9389-461a-a024-1db2bf68ea8d?from=github-us-tech) |
 | **Collaborative Robotics** | AI Research Engineer, Intern | Seattle, WA | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/34c25c5f-ab75-41c1-b3c2-cdd68677a1c0?from=github-us-tech) |
+| **Applied Materials** | AI/​Machine Learning Engineering, Intern | Santa Clara, CA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/9bac1821-dfe1-447b-a1a4-16dedf56a942?from=github-us-tech) |
 | **ASML** | Data Science & Computer Vision, Intern | San Diego, CA | — | Dec 15 | [Apply ↗](https://coawp.com/go/a546012f-6ee8-472f-b4b5-cc96d58b9d0b?from=github-us-tech) |
 | ↳ | E-Beam Inspection Algorithm, Intern | San Jose, CA | — | Dec 15 | [Apply ↗](https://coawp.com/go/80326c1c-7237-4904-a669-66629b748fea?from=github-us-tech) |
 | **Intel** | AI/​LLM Engineering PhD, Intern | Hillsboro, OR | — | Dec 15 | [Apply ↗](https://coawp.com/go/514e8d29-71f6-4822-b36f-e7abedb5b5a4?from=github-us-tech) |
@@ -496,7 +497,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Bosch** | AI Research, Intern | Pittsburgh, PA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/7af2951e-19fb-458e-8f2d-70b4ec2bc940?from=github-us-tech) |
 | **AbbVie** | Biologics Analytical R&D – Data Science (AI/​ML), Intern | North Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/d9cc37b5-4a51-4a03-9ab5-97c18cbd644f?from=github-us-tech) |
 | **Wayve** | FORGE, Intern | Sunnyvale, CA<br><sub>Hybrid</sub> | 4, 5 or 6 months | Dec 2 | [Apply ↗](https://coawp.com/go/cf45e2b8-a67d-4925-90f6-7be4ee34366a?from=github-us-tech) |
-| **Snorkel AI** | Research – RL, Intern | San Francisco, CA<br><sub>Hybrid</sub> | — | Dec 1 | [Apply ↗](https://coawp.com/go/2e9dd157-0678-4b62-8039-d094e8e5c31c?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1100,7 +1100,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,430 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,434 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
