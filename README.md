@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,616 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,614 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,10 +25,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 743 | 17 |
+| [Software Engineering](#software-engineering) | 742 | 17 |
 | [Data & Analytics](#data--analytics) | 545 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 457 | 9 |
-| [IT & Infrastructure](#it--infrastructure) | 192 | 8 |
+| [IT & Infrastructure](#it--infrastructure) | 191 | 8 |
 | [Cybersecurity](#cybersecurity) | 137 | 2 |
 | [Product & Project Management](#product--project-management) | 341 | 20 |
 | [Design](#design) | 201 | 5 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 743</sub>
+<sub>The newest 149 of 742</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -499,7 +499,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## IT & Infrastructure
 
-<sub>The newest 146 of 192</sub>
+<sub>The newest 146 of 191</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -637,7 +637,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Cambridge Investment Research** | IT Operations – Service Desk, Infrastructure, Intern | Fairfield, IA | — | Oct 18 | [Apply ↗](https://coawp.com/go/1d6487c5-fe60-43d8-88ee-a91fd8e87436?from=github-us-tech) |
 | **Lawrence Livermore National Laboratory (LLNL)** | HPC Cluster Engineer Academy – Computing, Intern | Livermore, CA | Summer 2027 | Oct 15 | [Apply ↗](https://coawp.com/go/8bcf32da-df27-4be4-91ab-1260c9d4b60a?from=github-us-tech) |
 | **RTX (Pratt & Whitney, Collins)** | System Administrator, Intern | Middletown, RI | Summer 2027 | Oct 14 | [Apply ↗](https://coawp.com/go/50df39d0-df57-4117-a92b-453480bf09ab?from=github-us-tech) |
-| **Encova** | Service Desk Analyst, Intern | Columbus, OH<br>West Virginia<br><sub>Hybrid</sub> | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/50514c98-60f8-43fc-b683-df9ab688f128?from=github-us-tech) |
 | **7-Eleven** | IT Field Manager, Intern | Sumter, SC | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/bf7bbc6d-0a72-46df-bc74-4507dfae1a83?from=github-us-tech) |
 | **Watts Water Technologies** | End User & Infrastructure Support, Intern | Andover, MN | Summer 2027 | Oct 12 | [Apply ↗](https://coawp.com/go/ece88dcf-6bcc-4b44-885f-d4e453e1fbf6?from=github-us-tech) |
 | **CannonDesign** | Service Desk Analyst, Intern | Chicago, IL | — | Oct 12 | [Apply ↗](https://coawp.com/go/a4457730-5fae-4e1f-8a0e-991233cd00b8?from=github-us-tech) |
@@ -648,6 +647,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Wireless Networking, Intern | San Jose, CA | — | Oct 7 | [Apply ↗](https://coawp.com/go/a2f24b05-ce91-4be1-b3b1-87fa2101b48d?from=github-us-tech) |
 | **GuideWell Mutual** | IT, Intern | Jacksonville, FL<br><sub>Hybrid</sub> | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/647ab7b4-75d1-4189-be87-1844bf5371e4?from=github-us-tech) |
 | **Tenstorrent** | AI Software – Cloud, Infrastructure & Data Centre, Intern | Austin, TX<br>Santa Clara, CA | — | Oct 7 | [Apply ↗](https://coawp.com/go/6ab5faf6-01bc-4e15-9640-ba34523246c0?from=github-us-tech) |
+| **Oceaneering** | IT SCM Business Analyst, Intern | Houston, TX | — | Oct 6 | [Apply ↗](https://coawp.com/go/ce15a5db-a234-4284-b9bc-9cd819d5b6bf?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1102,7 +1102,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,597 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,595 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
