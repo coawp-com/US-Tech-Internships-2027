@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,537 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,539 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -25,11 +25,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 726 | 15 |
+| [Software Engineering](#software-engineering) | 727 | 15 |
 | [Data & Analytics](#data--analytics) | 531 | 18 |
 | [AI & Machine Learning](#ai--machine-learning) | 424 | 8 |
 | [IT & Infrastructure](#it--infrastructure) | 187 | 10 |
-| [Cybersecurity](#cybersecurity) | 132 | 4 |
+| [Cybersecurity](#cybersecurity) | 133 | 4 |
 | [Product & Project Management](#product--project-management) | 334 | 20 |
 | [Design](#design) | 203 | 5 |
 
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 726</sub>
+<sub>The newest 149 of 727</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -653,7 +653,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>132 open roles</sub>
+<sub>133 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -724,6 +724,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Performance Contracting Group** | IT Security, Intern | Lenexa, KS | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/8bc62b2b-ac92-4bca-80ff-e41b439aa7ba?from=github-us-tech) |
 | **State of Wisconsin Investment Board** | Information Security, Intern | Madison, WI | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/374bd2c2-c843-4f7e-9e59-dbaceab19a51?from=github-us-tech) |
 | **Trace3** | Security, Intern | Irvine, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/8a5910ee-47a3-46c8-ac23-35faee38cdfa?from=github-us-tech) |
+| **Cohesity** | Security Governance & Risk, Intern | Heathrow, FL | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/748713c6-593d-4a9e-94ee-2a55ad1f0818?from=github-us-tech) |
 | **Tapestry** | IT, Digital & Data Analytics, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/1071fdc8-1ff0-462a-952e-209ef927e2a9?from=github-us-tech) |
 | **EP Wealth Advisors** | Cybersecurity, Intern | Torrance, CA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/ac7a734d-04e6-4c2a-9bda-97eb5630e27f?from=github-us-tech) |
 | **Encore** | IT Security, Intern | Coppell, TX | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/9dc5c70a-47b6-4bd7-b95b-8437bd83360e?from=github-us-tech) |
@@ -1097,7 +1098,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,523 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,524 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
