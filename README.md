@@ -2,21 +2,21 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,609 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,615 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 5 of 71 added in the past 7 days</sub>
+<sub>The newest 5 of 75 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Skydio** | Embedded Software Engineer, Intern | San Mateo, CA<br><sub>Hybrid</sub> | Summer, Fall 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ba2a0866-0881-4a1d-b82d-5f1f20f2edaf?from=github-us-tech) |
+| **Rocket Lab** | Spacecraft Operations, Intern | Littleton, CO | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/2591fa63-80ab-42f7-ae35-9d47fd356c27?from=github-us-tech) |
+| **Astera Labs** | MRP Data Analyst, Intern | San Jose, CA | — | Dec 30 | [Apply ↗](https://coawp.com/go/f98e368b-e3fe-49a2-a9e0-9b2bfd131f45?from=github-us-tech) |
 | **Muon Space** | Product Management – Information Systems, Intern | San Jose, CA | Summer 2027<br><sub>5 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/ea5037b9-b86e-4f3b-b5da-b86e7b9a2f81?from=github-us-tech) |
 | **SIG SAUER** | Industrial Design, Intern | Exeter, NH | Summer 2027<br><sub>4 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/280e9578-4a7e-46a2-b7b0-8a04cbc87688?from=github-us-tech) |
-| **Capgemini** | Software Developer, Intern | Massachusetts | 2 or 3 months | Dec 29 | [Apply ↗](https://coawp.com/go/0b313ff0-09ab-4c3a-9cfe-19996ef29d2d?from=github-us-tech) |
-| **Celestica** | Development Engineer, Intern | Austin, TX | Summer 2027<br><sub>3 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/08556a46-8cfa-4dae-a789-a9fa3043130e?from=github-us-tech) |
-| **Grainger** | Applied Machine Learning, Intern | Chicago, IL | — | Dec 29 | [Apply ↗](https://coawp.com/go/e9b37481-d039-48fd-8025-6cac7763dde6?from=github-us-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 740 | 15 |
-| [Data & Analytics](#data--analytics) | 543 | 13 |
-| [AI & Machine Learning](#ai--machine-learning) | 456 | 9 |
+| [Software Engineering](#software-engineering) | 743 | 17 |
+| [Data & Analytics](#data--analytics) | 545 | 15 |
+| [AI & Machine Learning](#ai--machine-learning) | 457 | 9 |
 | [IT & Infrastructure](#it--infrastructure) | 191 | 7 |
 | [Cybersecurity](#cybersecurity) | 137 | 2 |
 | [Product & Project Management](#product--project-management) | 341 | 20 |
@@ -37,10 +37,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 149 of 740</sub>
+<sub>The newest 149 of 743</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Skydio** | Embedded Software Engineer, Intern | San Mateo, CA<br><sub>Hybrid</sub> | Summer, Fall 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ba2a0866-0881-4a1d-b82d-5f1f20f2edaf?from=github-us-tech) |
+| **Rocket Lab** | Spacecraft Operations, Intern | Littleton, CO | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/2591fa63-80ab-42f7-ae35-9d47fd356c27?from=github-us-tech) |
 | **Capgemini** | Software Developer, Intern | Massachusetts | 2 or 3 months | Dec 29 | [Apply ↗](https://coawp.com/go/0b313ff0-09ab-4c3a-9cfe-19996ef29d2d?from=github-us-tech) |
 | **Celestica** | Development Engineer, Intern | [Austin, TX](https://coawp.com/go/08556a46-8cfa-4dae-a789-a9fa3043130e?from=github-us-tech)<br>[San Jose, CA](https://coawp.com/go/779b700b-4146-4bf2-8693-996682956138?from=github-us-tech) | Summer 2027<br><sub>3 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/08556a46-8cfa-4dae-a789-a9fa3043130e?from=github-us-tech) |
 | **SAIC** | Junior Embedded Software Engineer, Intern | Panama City Beach, FL | — | Dec 29 | [Apply ↗](https://coawp.com/go/fed7d7ba-caf7-4055-8c44-c7af03efa3fd?from=github-us-tech) |
@@ -105,6 +107,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **7-Eleven** | Software Engineer, Intern | Sumter, SC | — | Dec 17 | [Apply ↗](https://coawp.com/go/dc9f7149-d3d5-4780-b736-ddf0a904225d?from=github-us-tech) |
 | **Crane** | Software Engineer, Intern | Saddle Brook, NJ | — | Dec 17 | [Apply ↗](https://coawp.com/go/b9bcc28c-3bb6-41c5-ad1f-ab6bbc80a15a?from=github-us-tech) |
 | **Investure** | Software Engineer, Intern | Charlottesville, VA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/38c3e602-f95a-4371-9ef0-41b9db46d4d8?from=github-us-tech) |
+| **Micron Technology** | SSD Firmware, Intern | San Jose, CA | — | Dec 17 | [Apply ↗](https://coawp.com/go/12247b64-81cf-40f7-874b-b12279069227?from=github-us-tech) |
 | **Proofpoint** | Software Engineer, Co-op | Sunnyvale, CA | 6 months | Dec 17 | [Apply ↗](https://coawp.com/go/95d7460a-3357-4590-9514-57a765204133?from=github-us-tech) |
 | **Prophet** | Software Engineer – AI Foundry & Digital Growth, Intern | New York City, NY | — | Dec 17 | [Apply ↗](https://coawp.com/go/e0f71397-b670-464c-8b97-5056fb7aa59b?from=github-us-tech) |
 | **Schonfeld** | Software Engineering, Intern | Greenwich, CT | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/2561f738-c75e-484c-8d9f-e145e746c75d?from=github-us-tech) |
@@ -183,18 +186,16 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Embedded Software, Intern | Schaumburg, IL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/01237c89-8a59-40a3-b147-a46dfe0e3b92?from=github-us-tech) |
 | **Richmond National** | IT, Intern | Glen Allen, VA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/bac62a71-b378-41de-a246-51dadb17beaa?from=github-us-tech) |
 | **Trimble** | Software Testing Engineer, Intern | Westminster, CO | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/aa7a0ff5-e81a-41c3-aa1b-23761df4f153?from=github-us-tech) |
-| **Fortive** | Verification and Validation, Intern | Everett, WA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/e2a63755-76d5-448f-bd2e-22929618b285?from=github-us-tech) |
-| **Lucid Motors** | IT Salesforce Engineering, Intern | Newark, CA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/18038965-4b33-48a5-a160-4b7e19fbe005?from=github-us-tech) |
-| **Hypercubic** | Founding Software Engineer – Backend, Intern | San Francisco, CA | — | Dec 9 | [Apply ↗](https://coawp.com/go/bb37e5f1-f6a6-45fa-ae94-6e8ea22d8a10?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
 ## Data & Analytics
 
-<sub>The newest 147 of 543</sub>
+<sub>The newest 147 of 545</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Astera Labs** | MRP Data Analyst, Intern | San Jose, CA | — | Dec 30 | [Apply ↗](https://coawp.com/go/f98e368b-e3fe-49a2-a9e0-9b2bfd131f45?from=github-us-tech) |
 | **Grainger** | Data Science, Intern | Lake Forest, IL | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/f5e82812-7b0b-4708-94e4-d07860c09a6b?from=github-us-tech) |
 | **City of Philadelphia** | H.O.M.E Optimization, Intern | Philadelphia, PA | Spring 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/e7428c9c-fe6c-4f7a-bffb-c9dab989dfad?from=github-us-tech) |
 | **BMO** | Regulatory Data Analyst, Co-op | Chicago, IL | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/eaf0ef7c-6ce1-44b9-a534-fb5cca178911?from=github-us-tech) |
@@ -202,7 +203,8 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **FedEx Freight** | Data Scientist, Intern | Memphis, TN | — | Dec 28 | [Apply ↗](https://coawp.com/go/109632d1-c1b3-44fa-93c9-2ffb97d73d80?from=github-us-tech) |
 | **Cologix** | Business Intelligence & Data Analytics, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/cbfd9a78-1575-4b9d-9651-b0b7008eee01?from=github-us-tech) |
 | **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Performance Analyst, Intern | Cincinnati, OH | Winter 2027<br><sub>3 months</sub> | Dec 28 | [Apply ↗](https://coawp.com/go/c3ffd88f-43d4-41ba-b1df-438ffd323e5e?from=github-us-tech) |
-| **Blackstone** | Investment Data Science Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/9ae71711-533b-4cfb-bbd0-29d5287284d2?from=github-us-tech) |
+| **Blackstone** | Investment Data Science Summer Analyst | New York City, NY | Summer 2027 | Dec 27 | [Apply ↗](https://coawp.com/go/7f32d16f-c25f-4b73-8019-956a9f96de1a?from=github-us-tech) |
+| ↳ | Investment Data Science Summer Analyst | New York City, NY | Summer 2028 | Dec 27 | [Apply ↗](https://coawp.com/go/9ae71711-533b-4cfb-bbd0-29d5287284d2?from=github-us-tech) |
 | **Northrop Grumman** | Logistics Management Analyst, Intern | Palmdale, CA<br>San Diego, CA<br><sub>+3 more</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/8e0f38e4-eddc-45c1-ad14-3d41afa06cf3?from=github-us-tech) |
 | **Tools for Humanity** | Data Science Graduate, Intern | New York City, NY | — | Dec 25 | [Apply ↗](https://coawp.com/go/6ecf3d3c-5eb9-4d8f-8e13-f1352849d44a?from=github-us-tech) |
 | **ConnectPrep** | Data Analyst, Intern | Washington, DC<br><sub>Remote</sub> | — | Dec 24 | [Apply ↗](https://coawp.com/go/93099279-64c0-4c2f-9585-d3a9d5475667?from=github-us-tech) |
@@ -338,14 +340,12 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Economic Research, Intern | North Carolina | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/0a53eb24-d049-427b-a36d-9b04d9b58424?from=github-us-tech) |
 | ↳ | Risk and Resilience Assessment, Intern | North Carolina<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/804eae2e-8041-4f52-b497-81b62ebb3e01?from=github-us-tech) |
 | **Viking Forest Products** | Business Analytics, Intern | Eden Prairie, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/9ec30da0-610a-4083-99b5-173c3bb4e1ca?from=github-us-tech) |
-| **Shamrock Foods** | Business Analytics – Commercial Sales, Intern | Phoenix, AZ | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6fa7d31a-9a80-4cd7-be54-e1c8543a424e?from=github-us-tech) |
-| **Interactive Brokers** | Marketing Data Analytics and Automation, Intern | Greenwich, CT | — | Dec 8 | [Apply ↗](https://coawp.com/go/c6048745-b998-4843-9ad7-c54b5456abd6?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
 ## AI & Machine Learning
 
-<sub>The newest 146 of 456</sub>
+<sub>The newest 146 of 457</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -378,6 +378,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Applied Research Associates** | Data Science, Intern | Alexandria, VA | — | Dec 21 | [Apply ↗](https://coawp.com/go/d6973877-4bcf-4909-b9c5-3fcc899a21a4?from=github-us-tech) |
 | **State Street** | Software Engineer/​AI Engineering – Technology, Intern | Boston, MA<br>Quincy, MA | 6 months | Dec 20 | [Apply ↗](https://coawp.com/go/79d0535e-a362-45ab-988a-9cf416fe4ca0?from=github-us-tech) |
 | **Takeda** | Business Excellence, Intern | Round Lake, IL | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/86003e16-01ea-42b7-8324-be7749d458b6?from=github-us-tech) |
+| **Vertex Inc.** | AI & Automation – People + Culture, Intern | United States<br><sub>Remote</sub> | Winter 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/b8f8b56c-b39d-431e-a598-b0b62d7d213b?from=github-us-tech) |
 | **Exowatt** | Physical Systems & AI, Intern | Austin, TX<br>Miami, FL | Spring 2027 | Dec 19 | [Apply ↗](https://coawp.com/go/c050bade-9837-46f7-a4cf-be5a7f3715b6?from=github-us-tech) |
 | **Redwood Research** | Empirical Research, Intern | Berkeley, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/0a37c994-90b9-47fa-ae0e-5d64a3121a68?from=github-us-tech) |
 | **Hudson Pacific Properties** | NextGen – Innovation, Sustainability, Social Impact, Intern | Los Angeles, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/d449180c-204e-47f8-805e-925578ca03a0?from=github-us-tech) |
@@ -493,7 +494,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Snap Inc.** | Research, Intern | Bellevue, WA | 3 or 4 months | Dec 6 | [Apply ↗](https://coawp.com/go/310a7aee-76e5-4281-af0c-3080a2623ce6?from=github-us-tech) |
 | **Vertex Pharmaceuticals** | Statistical Programming, Intern | Boston, MA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/6c1613ea-5084-42bd-a6a6-614022c123a5?from=github-us-tech) |
 | **Seven Research** | Machine Learning Engineer, Intern | New York City, NY | — | Dec 5 | [Apply ↗](https://coawp.com/go/75716226-1780-4e02-8788-e58b22d4bb73?from=github-us-tech) |
-| **Rescale** | Agentic AI Solutions, Intern | United States<br><sub>Remote</sub> | — | Dec 4 | [Apply ↗](https://coawp.com/go/1fffc5a2-10bb-40e0-8437-ce94184d38ee?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1102,7 +1102,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,590 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,596 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
