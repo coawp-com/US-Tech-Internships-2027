@@ -512,6 +512,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Technical Information Systems, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 24 | [Apply ↗](https://coawp.com/go/523504ad-3c84-483c-9c44-2f8636ff7554?from=github-us-tech) |
 | **Gdit** | Cloud Services, Intern | Chantilly, VA | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/30fe14b0-9126-40da-b225-70bb08eb6cd4?from=github-us-tech) |
 | **Global Partners** | Oracle Support, Intern | Tallahassee, FL | — | Dec 23 | [Apply ↗](https://coawp.com/go/079b850b-5b9f-48c0-9767-2fe4314e6b06?from=github-us-tech) |
+| **Molson Coors** | IT, Intern | Milwaukee, WI | — | Dec 23 | [Apply ↗](https://coawp.com/go/0e53b3ef-1eef-45a7-a8e0-bd17140275d0?from=github-us-tech) |
 | **CoServ** | Systems Administrator, Intern | Corinth, TX | — | Dec 23 | [Apply ↗](https://coawp.com/go/ccdd3b73-834b-4fcf-beda-ad6856480a02?from=github-us-tech) |
 | **Brennan Center for Justice** | IT Undergraduate, Intern | New York City, NY | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/b4e12d76-c4c4-40c8-a773-ca61667ca1fd?from=github-us-tech) |
 | **Western Digital** | Information Technology, Intern | San Jose, CA | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/0632b3ec-874a-4bb5-b54e-7ada6ef36080?from=github-us-tech) |
@@ -642,7 +643,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Hardware Service Engineer, Intern | Illinois | — | Oct 11 | [Apply ↗](https://coawp.com/go/1dafe00e-ea76-43fb-91b8-bf1b2c95b75a?from=github-us-tech) |
 | ↳ | HPC/​AI System Admin HW/​SW Service Engineer, Intern | Tennessee | — | Oct 11 | [Apply ↗](https://coawp.com/go/aff42bb9-ac70-4c8c-98cb-5de9895f1c3d?from=github-us-tech) |
 | ↳ | Wireless Networking, Intern | San Jose, CA | — | Oct 7 | [Apply ↗](https://coawp.com/go/a2f24b05-ce91-4be1-b3b1-87fa2101b48d?from=github-us-tech) |
-| **Molson Coors** | IT, Intern | Milwaukee, WI | — | Oct 7 | [Apply ↗](https://coawp.com/go/0e53b3ef-1eef-45a7-a8e0-bd17140275d0?from=github-us-tech) |
 | **GuideWell Mutual** | IT, Intern | Jacksonville, FL<br><sub>Hybrid</sub> | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/647ab7b4-75d1-4189-be87-1844bf5371e4?from=github-us-tech) |
 | **Tenstorrent** | AI Software – Cloud, Infrastructure & Data Centre, Intern | Austin, TX<br>Santa Clara, CA | — | Oct 7 | [Apply ↗](https://coawp.com/go/6ab5faf6-01bc-4e15-9640-ba34523246c0?from=github-us-tech) |
 | **Oceaneering** | IT SCM Business Analyst, Intern | Houston, TX | — | Oct 6 | [Apply ↗](https://coawp.com/go/ce15a5db-a234-4284-b9bc-9cd819d5b6bf?from=github-us-tech) |
