@@ -2,13 +2,13 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,647 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,647 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 6 of 84 added in the past 7 days</sub>
+<sub>The newest 6 of 67 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,19 +25,19 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 752 | 20 |
-| [Data & Analytics](#data--analytics) | 551 | 15 |
+| [Software Engineering](#software-engineering) | 753 | 18 |
+| [Data & Analytics](#data--analytics) | 551 | 12 |
 | [AI & Machine Learning](#ai--machine-learning) | 456 | 9 |
-| [IT & Infrastructure](#it--infrastructure) | 194 | 8 |
+| [IT & Infrastructure](#it--infrastructure) | 194 | 6 |
 | [Cybersecurity](#cybersecurity) | 138 | 1 |
-| [Product & Project Management](#product--project-management) | 349 | 21 |
-| [Design](#design) | 207 | 10 |
+| [Product & Project Management](#product--project-management) | 348 | 12 |
+| [Design](#design) | 207 | 9 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
 
 ## Software Engineering
 
-<sub>The newest 148 of 752</sub>
+<sub>The newest 148 of 753</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -793,7 +793,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>The newest 148 of 349</sub>
+<sub>The newest 148 of 348</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -853,7 +853,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Oscar Health** | Technical Product Manager, Intern | New York City, NY | — | Dec 15 | [Apply ↗](https://coawp.com/go/dd9c6d11-2b90-4fc2-9a69-120dc2066fd2?from=github-us-tech) |
 | **CoServ** | Business Systems Analyst, Intern | Corinth, TX | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/4d427ea0-b289-4409-a9ce-d4a52dd6fb5d?from=github-us-tech) |
 | **Akamai** | Product Management, Intern | United States | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/76bf5be5-2485-485e-9c09-a1aa18752601?from=github-us-tech) |
-| **Berkshire Hathaway Energy** | Agile Delivery, Intern | Des Moines, IA | — | Dec 15 | [Apply ↗](https://coawp.com/go/8b0975ee-6e37-45a8-b0e7-3b0d9ff3134d?from=github-us-tech) |
 | **Anduril** | Program Manager, Intern | Honolulu, HI | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/03b83cd2-da10-4de5-837e-18fb549b7417?from=github-us-tech) |
 | **Constellation Brands** | SAP & Financial Systems, Intern<br><sub>Requires Spanish</sub> | Rochester, NY<br>Chicago, IL | — | Dec 14 | [Apply ↗](https://coawp.com/go/b93c934f-2a0f-4a26-9c4f-c17685d14bf4?from=github-us-tech) |
 | **NCR Atleos** | Business Analyst, Intern | San Francisco, CA | — | Dec 14 | [Apply ↗](https://coawp.com/go/c17adfc8-2db0-43e4-8812-7e9928b3b4f1?from=github-us-tech) |
@@ -941,6 +940,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Hunt Oil Company** | Operations and Technology Project Management, Intern | Dallas, TX | Spring 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/5be399fb-6f0b-4326-bf06-5fd3c4f33a9e?from=github-us-tech) |
 | **Fanatics** | Product Management – Card Tech, Intern | New York City, NY | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/7f2f7258-4d31-49e5-a140-543cd83e14fc?from=github-us-tech) |
 | **HUB International** | Associate Business Analyst, Intern | Chicago, IL | — | Nov 23 | [Apply ↗](https://coawp.com/go/77546d11-3663-4118-bda9-99424050a326?from=github-us-tech) |
+| **Illumio** | Product Manager, Intern | Sunnyvale, CA | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/8fe6e781-81fa-43f8-bfef-ab5ec10790a9?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
