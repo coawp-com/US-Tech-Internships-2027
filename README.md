@@ -2,21 +2,21 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,650 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,652 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 ## New this week
 
-<sub>The newest 7 of 72 added in the past 7 days</sub>
+<sub>The newest 6 of 74 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Samsung Research America** | Information-Theoretic Foundations, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/b72cac96-c382-4750-83ca-8dd04c0074e6?from=github-us-tech) |
+| **Mayo Clinic** | Computational Pathology and AI, Intern | Rochester, MN | — | Dec 31 | [Apply ↗](https://coawp.com/go/501d7e0f-5c9e-4188-8423-94fa692835cb?from=github-us-tech) |
+| **Samsung Research America** | AI Wireless Research, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/d3c38bbe-3700-4bec-b3cf-14b0866a334d?from=github-us-tech) |
+| ↳ | Information-Theoretic Foundations, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/b72cac96-c382-4750-83ca-8dd04c0074e6?from=github-us-tech) |
 | **Rocket Lab** | Spacecraft Operations, Intern | [Long Beach, CA](https://coawp.com/go/773b7a3c-6ef9-43e4-8998-331392b964a6?from=github-us-tech)<br>[Littleton, CO](https://coawp.com/go/2591fa63-80ab-42f7-ae35-9d47fd356c27?from=github-us-tech) | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/773b7a3c-6ef9-43e4-8998-331392b964a6?from=github-us-tech) |
 | **Microsoft** | Research – Large Language Model Foundations, Intern | Redmond, WA | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/4fc6005d-d281-47ab-959a-ee147db67a31?from=github-us-tech) |
-| **Celestica** | Development Engineer, Intern | [San Jose, CA](https://coawp.com/go/779b700b-4146-4bf2-8693-996682956138?from=github-us-tech)<br>[Austin, TX](https://coawp.com/go/08556a46-8cfa-4dae-a789-a9fa3043130e?from=github-us-tech) | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/779b700b-4146-4bf2-8693-996682956138?from=github-us-tech) |
-| **Woven** | Software Engineer – Full Stack, Intern | Ann Arbor, MI<br><sub>Hybrid</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/6caf2ad2-74b8-47ae-b72f-0fd9a307f940?from=github-us-tech) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Software Engineering](#software-engineering) | 757 | 19 |
 | [Data & Analytics](#data--analytics) | 551 | 13 |
-| [AI & Machine Learning](#ai--machine-learning) | 455 | 11 |
+| [AI & Machine Learning](#ai--machine-learning) | 457 | 13 |
 | [IT & Infrastructure](#it--infrastructure) | 194 | 6 |
 | [Cybersecurity](#cybersecurity) | 137 | 2 |
 | [Product & Project Management](#product--project-management) | 349 | 12 |
@@ -343,11 +343,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## AI & Machine Learning
 
-<sub>The newest 145 of 455</sub>
+<sub>The newest 145 of 457</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Samsung Research America** | Information-Theoretic Foundations, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/b72cac96-c382-4750-83ca-8dd04c0074e6?from=github-us-tech) |
+| **Mayo Clinic** | Computational Pathology and AI, Intern | Rochester, MN | — | Dec 31 | [Apply ↗](https://coawp.com/go/501d7e0f-5c9e-4188-8423-94fa692835cb?from=github-us-tech) |
+| **Samsung Research America** | AI Wireless Research, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/d3c38bbe-3700-4bec-b3cf-14b0866a334d?from=github-us-tech) |
+| ↳ | Information-Theoretic Foundations, Intern | Plano, TX | Summer 2027 | Dec 31 | [Apply ↗](https://coawp.com/go/b72cac96-c382-4750-83ca-8dd04c0074e6?from=github-us-tech) |
 | **Microsoft** | Research – Large Language Model Foundations, Intern | Redmond, WA | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/4fc6005d-d281-47ab-959a-ee147db67a31?from=github-us-tech) |
 | **Grainger** | Applied Machine Learning, Intern | Chicago, IL | — | Dec 29 | [Apply ↗](https://coawp.com/go/e9b37481-d039-48fd-8025-6cac7763dde6?from=github-us-tech) |
 | **Sharp Electronics** | AI & Automation, Intern | Montvale, NJ | — | Dec 29 | [Apply ↗](https://coawp.com/go/183a5ae4-2be7-43d2-aeef-5f92cb1cbe1e?from=github-us-tech) |
@@ -489,8 +491,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Eli Lilly** | Advanced Intelligence PhD Agentic AI – Manufacturing, Intern | Indianapolis, IN | — | Dec 6 | [Apply ↗](https://coawp.com/go/b7fa970e-a4d3-4efd-98ff-4f6c20733773?from=github-us-tech) |
 | ↳ | AI PhD – Causal Machine Learning and Digital Twins, Intern | Indianapolis, IN | — | Dec 6 | [Apply ↗](https://coawp.com/go/a343eec9-229a-4101-961c-9969012a4916?from=github-us-tech) |
 | ↳ | AI PhD ML Engineering, Intern | Indianapolis, IN | Summer 2027<br><sub>3 months</sub> | Dec 6 | [Apply ↗](https://coawp.com/go/0b9810ef-330c-4d2d-a192-0b02ebc196e2?from=github-us-tech) |
-| ↳ | Embodied AI – Advanced Intelligence, Intern | Indianapolis, IN | — | Dec 6 | [Apply ↗](https://coawp.com/go/8cf23b61-3eac-437d-8e38-37457b683f17?from=github-us-tech) |
-| **Komatsu** | Data Science, Intern | Pennsylvania | — | Dec 6 | [Apply ↗](https://coawp.com/go/fd24d7a9-2216-45b5-8af5-b799dd84b6ce?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1096,7 +1096,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,635 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,637 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
