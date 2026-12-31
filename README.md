@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,614 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,615 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [AI & Machine Learning](#ai--machine-learning) | 457 | 9 |
 | [IT & Infrastructure](#it--infrastructure) | 193 | 8 |
 | [Cybersecurity](#cybersecurity) | 137 | 2 |
-| [Product & Project Management](#product--project-management) | 342 | 20 |
+| [Product & Project Management](#product--project-management) | 343 | 20 |
 | [Design](#design) | 201 | 5 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -792,7 +792,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>The newest 148 of 342</sub>
+<sub>The newest 148 of 343</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -871,6 +871,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Danaher (Cytiva, Precision NanoSystems)** | Product Management, Intern | Logan, UT | — | Dec 9 | [Apply ↗](https://coawp.com/go/8e336e0c-ea3c-41a2-940b-b1f280c37c29?from=github-us-tech) |
 | **Menasha Corporation** | Business Transformation, Intern | Neenah, WI | — | Dec 9 | [Apply ↗](https://coawp.com/go/51202f9d-6fcd-4c1a-afea-c4e9d4114d02?from=github-us-tech) |
 | **Proofpoint** | Technical Program Manager, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/d1109afd-630e-4f44-8397-f5b1284ef646?from=github-us-tech) |
+| **UMB** | Data Product Management, Intern | Kansas City, MO<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/74abe449-a946-458a-bc5e-f8e83b9a27c6?from=github-us-tech) |
 | **Smartsheet** | Product Management – vsActual Team, Intern | Bellevue, WA | Summer 2027<br><sub>3 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/20b0a2f6-9c39-46ba-a522-5c27e42ff162?from=github-us-tech) |
 | **Seaman** | Product Management & Pricing, Intern | Wooster, OH | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/a694c828-ad48-4fed-882d-cec835fa6dde?from=github-us-tech) |
 | **BorgWarner** | Program Management, Intern | North Carolina | — | Dec 8 | [Apply ↗](https://coawp.com/go/82d0c714-9596-410a-8b61-3294230bf212?from=github-us-tech) |
@@ -939,7 +940,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | ↳ | Technical Product Management, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/8bd27b80-2a4e-4a52-88de-5781d062b01c?from=github-us-tech) |
 | ↳ | Product Management – Solution Economics, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/64edc7d1-59e8-436c-8d99-eb627785f83b?from=github-us-tech) |
 | ↳ | Technical Program Manager, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/80ef80f0-e14b-4c52-acc2-7b040dd9f83b?from=github-us-tech) |
-| **Capital Technology Group** | Agile, Intern | Silver Spring, MD<br><sub>Hybrid</sub> | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/2b95c958-1249-42e0-9bce-67e413ed4a28?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1096,7 +1096,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,600 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,601 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
