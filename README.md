@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,637 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,636 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Data & Analytics](#data--analytics) | 546 | 13 |
 | [AI & Machine Learning](#ai--machine-learning) | 457 | 13 |
 | [IT & Infrastructure](#it--infrastructure) | 194 | 6 |
-| [Cybersecurity](#cybersecurity) | 137 | 2 |
+| [Cybersecurity](#cybersecurity) | 136 | 2 |
 | [Product & Project Management](#product--project-management) | 349 | 13 |
 | [Design](#design) | 206 | 9 |
 
@@ -649,7 +649,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Cybersecurity
 
-<sub>137 open roles</sub>
+<sub>136 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -704,7 +704,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Cryptic Vector** | Cyber Engineering, Intern | Boston, MA<br>Cincinnati, OH<br><sub>+2 more</sub> | — | Dec 1 | [Apply ↗](https://coawp.com/go/b70d7eb6-1c13-461b-bc71-fd703da7a897?from=github-us-tech) |
 | **Robinhood** | Enterprise Security, Intern | Menlo Park, CA | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/b60458d5-593a-4bd2-bef5-43da7a6154bf?from=github-us-tech) |
 | **AT&T** | Cybersecurity, Intern | Middletown, NJ<br>Dallas, TX<br><sub>Remote, +1 more</sub> | — | Nov 30 | [Apply ↗](https://coawp.com/go/a55b8246-ed77-41c9-87a6-941794dda3ce?from=github-us-tech) |
-| **CoStar Group** | Security Engineer, Intern | [Arlington, VA](https://coawp.com/go/5d6673f1-0241-443e-a4f6-e9e744334f02?from=github-us-tech)<br>[Richmond, VA](https://coawp.com/go/4de03b90-1e0f-4d75-afe0-77b39af3e8e3?from=github-us-tech) | Summer 2027 | Nov 29 | [Apply ↗](https://coawp.com/go/5d6673f1-0241-443e-a4f6-e9e744334f02?from=github-us-tech) |
 | **Coinbase** | Security Engineer, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 25 | [Apply ↗](https://coawp.com/go/792173c4-5e14-4d87-adb8-1a02a3ed3a1b?from=github-us-tech) |
 | **NHA** | IT Enterprise App, Intern | Grand Rapids, MI | — | Nov 25 | [Apply ↗](https://coawp.com/go/ebd72223-6d38-49e7-8a3f-c9c551d85c14?from=github-us-tech) |
 | **Emerson Collective** | Technology – Cyber Operations, Intern | Washington, DC | Summer 2027 | Nov 24 | [Apply ↗](https://coawp.com/go/23718b4c-94cd-4f68-bb5c-5fca8a841a52?from=github-us-tech) |
@@ -725,6 +724,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **State of Wisconsin Investment Board** | Information Security, Intern | Madison, WI | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/374bd2c2-c843-4f7e-9e59-dbaceab19a51?from=github-us-tech) |
 | **Trace3** | Security, Intern | Irvine, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/8a5910ee-47a3-46c8-ac23-35faee38cdfa?from=github-us-tech) |
 | **Cohesity** | Security Governance & Risk, Intern | Heathrow, FL | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/748713c6-593d-4a9e-94ee-2a55ad1f0818?from=github-us-tech) |
+| **CoStar Group** | Security Engineer, Intern | Richmond, VA | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/4de03b90-1e0f-4d75-afe0-77b39af3e8e3?from=github-us-tech) |
 | **Tapestry** | IT, Digital & Data Analytics, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/1071fdc8-1ff0-462a-952e-209ef927e2a9?from=github-us-tech) |
 | **EP Wealth Advisors** | Cybersecurity, Intern | Torrance, CA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/ac7a734d-04e6-4c2a-9bda-97eb5630e27f?from=github-us-tech) |
 | **Encore** | IT Security, Intern | Coppell, TX | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/9dc5c70a-47b6-4bd7-b95b-8437bd83360e?from=github-us-tech) |
