@@ -25,8 +25,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Software Engineering](#software-engineering) | 746 | 17 |
-| [Data & Analytics](#data--analytics) | 545 | 15 |
+| [Software Engineering](#software-engineering) | 745 | 17 |
+| [Data & Analytics](#data--analytics) | 546 | 15 |
 | [AI & Machine Learning](#ai--machine-learning) | 460 | 13 |
 | [IT & Infrastructure](#it--infrastructure) | 186 | 5 |
 | [Cybersecurity](#cybersecurity) | 129 | 2 |
@@ -37,7 +37,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Software Engineering
 
-<sub>The newest 150 of 746</sub>
+<sub>The newest 150 of 745</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -62,7 +62,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Overview Energy** | Embedded Systems, Intern | Ashburn, VA | Summer 2027<br><sub>3 months</sub> | Dec 23 | [Apply ↗](https://coawp.com/go/9e93a068-3f32-46fb-8e19-7144d7162fd2?from=github-us-tech) |
 | **North Atlantic Industries** | Test Automation Engineer, Intern | Bohemia, NY | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/4a67baee-7ae6-421a-9f8f-5c5af27e4e15?from=github-us-tech) |
 | **Delta Dental** | Application Development, Intern | Okemos, MI<br><sub>Hybrid</sub> | Spring 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/de233a34-0477-4ae1-ad7f-bafd9ebd35d3?from=github-us-tech) |
-| **SPS Commerce** | Software Engineer, Intern | Minneapolis, MN<br><sub>Hybrid</sub> | 3 months | Dec 22 | [Apply ↗](https://coawp.com/go/67d40331-5572-488a-9863-7c4b15a5e68a?from=github-us-tech) |
 | **T.D. Williamson** | Engineering, Intern | Tulsa, OK | Summer 2027 | Dec 22 | [Apply ↗](https://coawp.com/go/326e4307-b249-426e-b1f2-b7d93b8c6fc5?from=github-us-tech) |
 | **VIAVI Solutions** | Software Engineering, Co-op | Bothell, WA | — | Dec 22 | [Apply ↗](https://coawp.com/go/0b34f99b-d72e-4bd8-b891-f9d6dd3a1d23?from=github-us-tech) |
 | **Savannah River National Laboratory** | Global Security Software Engineer, Intern | Aiken, SC | — | Dec 22 | [Apply ↗](https://coawp.com/go/209c4896-73a5-432c-9d51-c1aaf4e64789?from=github-us-tech) |
@@ -186,12 +185,13 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **HPE** | Cloud Developer, Intern | Sunnyvale, CA | — | Dec 9 | [Apply ↗](https://coawp.com/go/b801d735-eb41-4157-8f36-fafcc0d66843?from=github-us-tech) |
 | **Leidos** | Software Engineering, Intern | Huntsville, AL | — | Dec 9 | [Apply ↗](https://coawp.com/go/f82d1ea5-3bd1-4898-951f-25ddc7794859?from=github-us-tech) |
 | **Motorola Solutions** | Audio Software Engineering, Intern | Plantation, FL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/7c2f831e-d42d-4f61-b9c7-4f0de8653b9b?from=github-us-tech) |
+| ↳ | Embedded Software, Intern | Schaumburg, IL | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/01237c89-8a59-40a3-b147-a46dfe0e3b92?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
 ## Data & Analytics
 
-<sub>The newest 148 of 545</sub>
+<sub>The newest 148 of 546</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
