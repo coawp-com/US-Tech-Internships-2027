@@ -2,7 +2,7 @@
 
 # US Tech Internships 2027
 
-Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,600 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 tech internships and co-ops in the US, in software engineering, data science, machine learning and AI, IT and security, and product and design. **2,599 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: New York City, San Francisco, San Jose, Chicago and Mountain View. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -30,7 +30,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [AI & Machine Learning](#ai--machine-learning) | 460 | 12 |
 | [IT & Infrastructure](#it--infrastructure) | 185 | 5 |
 | [Cybersecurity](#cybersecurity) | 128 | 2 |
-| [Product & Project Management](#product--project-management) | 343 | 12 |
+| [Product & Project Management](#product--project-management) | 342 | 12 |
 | [Design](#design) | 197 | 10 |
 
 Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [business](https://github.com/coawp-com/US-Business-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [tech in Canada](https://github.com/coawp-com/Canadian-Tech-Internships-2027).
@@ -792,7 +792,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 ## Product & Project Management
 
-<sub>The newest 150 of 343</sub>
+<sub>The newest 150 of 342</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -868,7 +868,6 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **Pinterest** | Product Manager, Intern | San Francisco, CA | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/f04282f0-0816-48ba-8f9b-712b15b49d4c?from=github-us-tech) |
 | **Atoms** | MBA Technical Strategy and Operations, Intern | San Francisco, CA | — | Dec 11 | [Apply ↗](https://coawp.com/go/20f03c8f-b1c0-4aba-b196-b5cb059e9569?from=github-us-tech) |
 | **Vontier** | Product Owner, Intern | Raleigh, NC | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/d237c8fd-4f39-44b1-ba64-55332a734ded?from=github-us-tech) |
-| **Elevance Health** | Commercial Product Development, Intern | Atlanta, GA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/e2b81a0b-00d7-440d-9128-bf2f12d9f4b3?from=github-us-tech) |
 | **NVIDIA** | Technical Program Management – Tools Automation, Intern | Santa Clara, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/eec3f285-a46a-4b77-b265-ed97315f9c77?from=github-us-tech) |
 | **Legend Biotech** | Corporate IT, Intern | Bridgewater, NJ | — | Dec 10 | [Apply ↗](https://coawp.com/go/129b44a3-b628-479c-935a-47af88343ec4?from=github-us-tech) |
 | **Adobe** | Design Program Manager, Intern | San Jose, CA<br>San Francisco, CA | Summer 2027<br><sub>5 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/5d98b3f0-770e-4997-9fd3-87aada03aa6b?from=github-us-tech) |
@@ -942,6 +941,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 | **HUB International** | Associate Business Analyst, Intern | Chicago, IL | — | Nov 23 | [Apply ↗](https://coawp.com/go/77546d11-3663-4118-bda9-99424050a326?from=github-us-tech) |
 | **Illumio** | Product Manager, Intern | Sunnyvale, CA | Summer 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/8fe6e781-81fa-43f8-bfef-ab5ec10790a9?from=github-us-tech) |
 | ↳ | Technical Product Management, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/8bd27b80-2a4e-4a52-88de-5781d062b01c?from=github-us-tech) |
+| ↳ | Product Management – Solution Economics, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Nov 23 | [Apply ↗](https://coawp.com/go/64edc7d1-59e8-436c-8d99-eb627785f83b?from=github-us-tech) |
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
@@ -1100,7 +1100,7 @@ Also see the lists for [engineering](https://github.com/coawp-com/US-Engineering
 
 <p align="right"><sub><a href="#us-tech-internships-2027">Back to top</a></sub></p>
 
-**[View 1,581 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
+**[View 1,580 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=software,data,it_security,product_design&utm_source=github&utm_medium=readme&utm_campaign=us-tech)**
 
 ## Questions
 
